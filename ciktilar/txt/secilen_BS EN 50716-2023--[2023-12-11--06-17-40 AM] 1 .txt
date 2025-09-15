@@ -1,0 +1,1424 @@
+- Attention is drawn to the possibility that some of the elements of this document may be the subject of patent rights. (k1=0.4052, sayfa=8, satır=37-38)
+
+- CENELEC shall not be held responsible for identifying any or all such patent rights; This document is read in conjunction with EN 50126-1 “Railway applications – The specification and demonstration of Reliability, Availability, Maintainability and Safety (RAMS): Basic requirements and generic process” [1] and EN 50126-2 “Railway applications – The specification and demonstration of Reliability, Availability, Maintainability and Safety (RAMS): Systems Approach to Safety” [2]. (k1=0.3901, sayfa=8, satır=38-42)
+
+- Any feedback and questions on this document should be directed to the users’ national committee. (k1=0.5073, sayfa=9, satır=3-3)
+
+- A complete listing of these bodies can be found on the CENELEC website. (k1=0.5758, sayfa=9, satır=3-4)
+
+- The current state-of-the-art is such that neither the application of quality assurance methods (so- called fault avoiding measures and fault detecting measures) nor the application of software fault tolerant approaches can guarantee the absolute safety of the software. (k1=0.3984, sayfa=10, satır=36-38)
+
+- This document does not specify the requirements for the development, implementation, maintenance and/or operation of security policies or security services needed to meet cybersecurity requirements that may be needed by the safety-related system. (k1=0.4487, sayfa=11, satır=42-44)
+
+- Cyber attacks can affect not only the operation but also the functional safety of a system. (k1=0.5608, sayfa=11, satır=44-45)
+
+- For cybersecurity, appropriate standards should be applied. (k1=0.5171, sayfa=11, satır=45-45)
+
+- It may be necessary to balance between measures against systematic errors and measures against security threats. (k1=0.5600, sayfa=12, satır=1-2)
+
+- An example is the need for fast security updates of software arising from security threats, whereas if such software is safety related, it should be thoroughly developed, tested, validated and approved before any update. (k1=0.5631, sayfa=12, satır=2-4)
+
+- 1.1 This document specifies the process and technical requirements for the development of software for programmable electronic systems for use in: — control, command for signalling applications, — applications on-board of rolling stock. (k1=0.2640, sayfa=13, satır=1-4)
+
+- 1.5 This document also addresses the use of pre-existing software (as defined in 3.1.16) and tools. (k1=0.3632, sayfa=13, satır=20-20)
+
+- COTS Commercial off-the-shelf M R V&V Verification and Validation 4.1 The allocation of system functions to software, as well as software interfaces, shall be identified in the system documentation. (k1=0.6481, sayfa=20, satır=1-7)
+
+- The system in which the software is embedded shall be fully defined with respect to the following: — functions and interfaces; — application conditions; — configuration or architecture of the system; — hazards to be controlled; — safety integrity requirements; — apportionment of requirements and allocation of SIL or Basic Integrity to software and hardware; — timing constraints. (k1=0.6509, sayfa=20, satır=7-17)
+
+- 4.2 The software integrity shall be specified as one of five levels, from Basic Integrity (the lowest) to SIL 4 (the highest). (k1=0.6457, sayfa=20, satır=24-25)
+
+- 4.3 The required software integrity level shall be decided and assessed at system level, on the basis of the system safety integrity level and the level of risk associated with the use of the software in the system. (k1=0.6458, sayfa=20, satır=26-28)
+
+- 4.4 At least the Basic Integrity requirements of this document shall be fulfilled for the software part of functions that have a safety impact below SIL 1. For non-safety related functions a software quality assurance process shall be used. (k1=0.6557, sayfa=21, satır=1-3)
+
+- This may be achieved by applying the Basic Integrity requirements from this software standard, ISO/IEC/IEEE 90003 [19], or alternative codes of practice. (k1=0.7059, sayfa=21, satır=3-4)
+
+- 4.5 To conform to this document it shall be shown that each of the requirements has been satisfied to the software integrity level defined and therefore the objective of the subclause in question has been met. (k1=0.7148, sayfa=21, satır=5-7)
+
+- 4.6 Where a requirement is qualified by the words “to the extent required by the software integrity level”, this indicates that a range of techniques and measures shall be used to satisfy that requirement. (k1=0.7054, sayfa=21, satır=8-10)
+
+- 4.7 Where 4.6 is applied, tables from normative Annex A shall be used to assist in the selection of techniques and measures appropriate to the software integrity level. (k1=0.7778, sayfa=21, satır=11-12)
+
+- The selection shall be documented in the Software Quality Assurance Plan or in another document referenced by the Software Quality Assurance Plan. (k1=0.7304, sayfa=21, satır=12-14)
+
+- Guidance to these techniques is given in the informative Annex D. (k1=0.6387, sayfa=21, satır=14-14)
+
+- This is not necessary if an approved combination of techniques given in the corresponding table is used. (k1=0.6334, sayfa=21, satır=18-19)
+
+- The selected techniques shall be demonstrated to have been applied correctly. (k1=0.7120, sayfa=21, satır=19-20)
+
+- 4.9 If a technique or measure is proposed to be used that is not contained in the tables then its effectiveness and suitability in meeting the particular requirement and overall objective of the subclause shall be justified and recorded in either the Software Quality Assurance Plan or in another document referenced by the Software Quality Assurance Plan. (k1=0.7133, sayfa=21, satır=21-24)
+
+- 4.10 Compliance with the requirements of a particular subclause and their respective techniques and measures detailed in the tables shall be verified by the inspection of documents. (k1=0.7153, sayfa=21, satır=25-26)
+
+- Where appropriate, other objective evidence, auditing and the witnessing of tests shall also be taken into account. (k1=0.6441, sayfa=21, satır=26-27)
+
+- 4.11 Software developed according to any version of EN 50128 or EN 50657 may be considered as compliant and not subject to the requirements on pre-existing software. (k1=0.6801, sayfa=21, satır=28-29)
+
+- This ensures continuity in the application of these standards, i.e. software that was developed in accordance with the previous software standards can still be re-used for new projects. (k1=0.5630, sayfa=21, satır=30-31)
+
+- 5.1.2 Requirements (k1=0.4608, sayfa=21, satır=39-39)
+
+- 5.1.2.1 As a minimum, the supplier shall implement requirements dealing with the organization and management of the personnel and responsibilities. (k1=0.5914, sayfa=21, satır=40-41)
+
+- These requirements can be met with the related parts of EN ISO 9001 [18]. (k1=0.5327, sayfa=21, satır=42-42)
+
+- 5.1.2.2 Intentionally left blank 5.1.2.3 The personnel assigned to the roles involved in the development or maintenance of the software shall be named and recorded. (k1=0.6365, sayfa=22, satır=1-3)
+
+- 5.1.2.4 An Assessor shall be appointed for SIL 1 to SIL 4. The Assessor may be appointed by the supplier or by the customer. (k1=0.6831, sayfa=22, satır=4-5)
+
+- 5.1.2.5 The Assessor may be part of any stakeholder organization (e.g. supplier, customer or third- party organisations). (k1=0.6708, sayfa=22, satır=6-7)
+
+- 5.1.2.6 The Assessor shall be independent from the project team and shall be a different entity, organizationally independent, from those undertaking other roles in the project. (k1=0.5660, sayfa=22, satır=8-9)
+
+- 5.1.2.7 The Assessor shall be given authority to perform the assessment of the software. (k1=0.6028, sayfa=22, satır=13-13)
+
+- 5.1.2.8 The Validator shall give agreement or disagreement for the software release. (k1=0.6400, sayfa=22, satır=14-14)
+
+- 5.1.2.9 Throughout the Software Lifecycle, the assignment of roles to persons shall be in accordance with 5.1.2.10 to 5.1.2.12 (see Figure 2 for an illustration of the organizational structure). (k1=0.6003, sayfa=22, satır=15-16)
+
+- 5.1.2.10 The following provisions apply for Basic Integrity, SIL 1, SIL 2, SIL 3 and SIL 4: a) A role may be shared by more than one person and, when not explicitly forbidden, a person may fulfil more than one role. (k1=0.5676, sayfa=23, satır=2-4)
+
+- Role names (e.g. Requirements Manager, Designer, Implementer, Tester, Verifier, Validator) indicate generically one or more members of the related entity. b) A Validator or Verifier shall not be a Requirements Manager, Designer or Implementer. (k1=0.5688, sayfa=23, satır=5-7)
+
+- c) A Requirements Manager, Designer or Implementer shall neither report to, nor manage or supervise, a Validator and vice versa. d) A Validator shall not be the Project Manager. e) A Configuration Manager shall not be a Validator. f) The roles of the Verifier and the Validator shall be assigned to entities defined at the project level and shall remain unchanged throughout the development project. (k1=0.6156, sayfa=24, satır=1-6)
+
+- Any change of personnel shall not jeopardize the activities and shall be documented and justified. (k1=0.6340, sayfa=24, satır=6-7)
+
+- However, a Requirements Manager, Designer or Implementer for a software component may be Tester for a different software component. (k1=0.6072, sayfa=24, satır=18-19)
+
+- This principle may also be applied at higher system levels (i.e. for Software Integration Testing, Software/Hardware Integration Testing, and Overall Software Testing), if the necessary independence between design/implementation and testing is ensured and demonstrated. (k1=0.6489, sayfa=24, satır=19-22)
+
+- Tests can be specified and executed by either a Tester or other parties such as the Requirements Manager, Designer or Implementer if the provisions in 6.1.4.1 are complied with. (k1=0.6467, sayfa=24, satır=23-24)
+
+- 5.1.2.12 The following provisions apply for SIL 3 and SIL 4: a) A Validator shall not report to the Project Manager. (k1=0.5717, sayfa=24, satır=25-26)
+
+- However, Validators inform the Project Manager about their decisions. b) If a Validator performs Verifier activities, another Validator shall review related verification activities and documents. (k1=0.3856, sayfa=24, satır=27-31)
+
+- 5.2.2 Requirements 5.2.2.1 The key competencies required for each role in the software development are defined in Annex B. (k1=0.4617, sayfa=24, satır=36-38)
+
+- If additional experience, capabilities or qualifications are required for a role in the software lifecycle, these shall be defined in the Software Quality Assurance Plan. (k1=0.6176, sayfa=24, satır=38-39)
+
+- 5.2.2.2 Documented evidence of personnel competence, including technical knowledge, qualifications, relevant experience and appropriate training, shall be maintained by the supplier’s organization in order to demonstrate appropriate safety organization. (k1=0.6234, sayfa=24, satır=40-44)
+
+- 5.2.2.3 The organization shall maintain procedures to manage the competence of personnel to suit appropriate roles in accordance to applicable quality standards. (k1=0.3986, sayfa=25, satır=1-2)
+
+- 5.2.2.4 Once it has been proved to the satisfaction of an Assessor or by a certification that competence has been demonstrated for all personnel appointed in various roles, each individual will need to show continuous maintenance and, if needed, development of competence. (k1=0.4201, sayfa=25, satır=3-5)
+
+- EN ISO 9001:2015 and ISO/IEC/IEEE 90003:2018, 7.2 “Competence” may be used. (k1=0.5450, sayfa=25, satır=8-8)
+
+- 5.2.2.5 Responsibilities shall be compliant with the requirements defined in Annex B (Tables B.1 to B.9). (k1=0.5566, sayfa=25, satır=9-10)
+
+- 5.3.1.2 To record all information pertinent to the software throughout the lifecycle of the software. (k1=0.3074, sayfa=25, satır=13-13)
+
+- 5.3.2 Requirements (k1=0.3660, sayfa=25, satır=14-14)
+
+- 5.3.2.1 A lifecycle model for the development of software shall be selected. (k1=0.7545, sayfa=25, satır=15-15)
+
+- It shall be detailed in the Software Quality Assurance Plan in accordance with 6.5. (k1=0.6533, sayfa=25, satır=15-16)
+
+- 5.3.2.2 The lifecycle model shall take into account the possibility of iterations within and between phases. (k1=0.5466, sayfa=25, satır=17-18)
+
+- 5.3.2.3 Quality Assurance procedures shall run in parallel with lifecycle activities and use the same terminology. (k1=0.6095, sayfa=25, satır=21-22)
+
+- 5.3.2.4 The Software Quality Assurance Plan, Software Verification Plan, Software Validation Plan and Software Configuration Management Plan shall be drawn up at the start of the project and maintained throughout the software development lifecycle. (k1=0.6967, sayfa=25, satır=23-25)
+
+- 5.3.2.5 All activities to be performed during a phase shall be defined and planned prior to the commencement of the phase. (k1=0.7143, sayfa=25, satır=26-27)
+
+- 5.3.2.6 All documents shall be structured to allow continued expansion in parallel with the development process. (k1=0.6451, sayfa=25, satır=28-29)
+
+- 5.3.2.7 For each document, traceability shall be provided in terms of a unique reference number and a defined and documented relationship with other documents. (k1=0.6350, sayfa=25, satır=30-31)
+
+- 5.3.2.8 Each term, acronym or abbreviation shall have the same meaning in every document. (k1=0.6188, sayfa=25, satır=32-32)
+
+- If, for historical reasons, this is not possible, the different meanings shall be listed and the references given. (k1=0.5992, sayfa=25, satır=32-33)
+
+- 5.3.2.10 Each item or concept shall be referred to by the same name or description in every document. (k1=0.6416, sayfa=25, satır=41-42)
+
+- 5.3.2.12 When documents which are produced by independent roles are combined into a single document, the relation to the parts produced by any independent role shall be traced within the document. (k1=0.5934, sayfa=26, satır=1-3)
+
+- 5.3.2.13 Documents may be combined or divided in accordance with 5.3.2.12. Some development steps may be combined, divided or, when justified, eliminated, at the discretion of the Project Manager and with the agreement of the Validator. (k1=0.6312, sayfa=26, satır=4-6)
+
+- Documents can be generated from databases or modelling tools. (k1=0.6252, sayfa=26, satır=6-7)
+
+- When generating documents from databases or modelling tools the traceability between document version and database version shall be preserved. (k1=0.5413, sayfa=26, satır=7-8)
+
+- 5.3.2.14 It shall be established that any lifecycle or documentation structure adopted meets all the objectives and requirements of this document. (k1=0.4521, sayfa=26, satır=11-12)
+
+- 6.1.3 Output documents 6.1.4 Requirements 6.1.4.1 Tests specified and/or executed by other parties such as the Requirements Manager, Designer or Implementer, if fully documented and complying with the following requirements, may be accepted by the Verifier and/or the Validator. (k1=0.5976, sayfa=26, satır=18-22)
+
+- The rationale for using test evidence provided by those other parties shall be documented in the verification and/or validation reports. (k1=0.6506, sayfa=26, satır=22-23)
+
+- 6.1.4.2 Measurement equipment used for testing shall be calibrated appropriately. (k1=0.6842, sayfa=26, satır=24-24)
+
+- Any tools, hardware or software, used for testing shall be shown to be suitable for the purpose. (k1=0.6944, sayfa=26, satır=24-25)
+
+- 6.1.4.3 Software testing shall be documented by a Test Specification and a Test Report, as defined in the following. (k1=0.7086, sayfa=26, satır=26-27)
+
+- 6.1.4.4 Each Test Specification shall document the following: a) test objectives; b) test cases, test data and expected results; c) types of tests to be performed; d) test environment, tools, configuration and programs; e) test criteria on which the completion of the test will be judged; f) the criteria and degree of test coverage to be achieved; g) the roles and responsibilities of the personnel involved in the test process; h) the requirements which are covered by the test specification; i) the selection and utilization of the software test equipment. (k1=0.6417, sayfa=27, satır=1-19)
+
+- 6.1.4.5 A Test Report shall be produced as follows: a) the Test Report shall mention the Tester names, state the test results and whether the test objectives and test criteria of the Test Specification have been met. (k1=0.7236, sayfa=27, satır=20-23)
+
+- Failures shall be documented and summarized; b) test cases and their results shall be recorded, preferably in a machine-readable form for subsequent analysis; c) tests shall be repeatable and, if practicable, be performed by automatic means; d) test scripts for automatic test execution shall be verified against the Test Specification; e) the identity and configuration of all items involved (hardware used, software used, equipment used, equipment calibration, as well as version information of the test specification) shall be documented; f) an evaluation of the test coverage and test completion shall be provided and any deviations noted. (k1=0.6834, sayfa=27, satır=23-38)
+
+- The objective of software verification is to examine and arrive at a judgment based on evidence that output items (process, documentation, software or application) of a specific development phase fulfil the requirements and plans with respect to completeness, correctness and consistency. (k1=0.6267, sayfa=27, satır=39-41)
+
+- 6.2.4 Requirements (k1=0.5173, sayfa=28, satır=1-1)
+
+- 6.2.4.1 Verification shall be documented by at least a Software Verification Plan and one or more (process-related) Verification Reports. (k1=0.7631, sayfa=28, satır=2-3)
+
+- 6.2.4.2 A Software Verification Plan shall be written, under the responsibility of the Verifier, on the basis of the necessary documentation. (k1=0.7554, sayfa=28, satır=4-5)
+
+- Requirements from 6.2.4.3 to 6.2.4.9 refer to the Software Verification Plan. (k1=0.6268, sayfa=28, satır=6-6)
+
+- 6.2.4.3 The Software Verification Plan shall describe the activities to be performed to ensure proper verification and that particular design or other verification needs are suitably provided for. (k1=0.6550, sayfa=28, satır=7-8)
+
+- 6.2.4.4 During development (and depending upon the size of the system) the plan may be sub-divided into a number of child documents, as the detailed needs of verification become clearer. (k1=0.6766, sayfa=28, satır=9-10)
+
+- 6.2.4.5 The Software Verification Plan shall document all the criteria, techniques and tools to be used in the verification process. (k1=0.7905, sayfa=28, satır=11-12)
+
+- The Software Verification Plan shall include techniques and measures chosen from Table A.5, Table A.6 and Table A.7. The selected combination shall be justified as a set satisfying 4.8, 4.9 and 4.10. (k1=0.7622, sayfa=28, satır=12-14)
+
+- 6.2.4.6 The Software Verification Plan shall describe the activities to be performed to ensure correctness and consistency with respect to the input to that phase. (k1=0.6969, sayfa=28, satır=15-16)
+
+- 6.2.4.7 In each development phase it shall be shown that the functional, performance and safety requirements are met. (k1=0.6176, sayfa=28, satır=18-19)
+
+- 6.2.4.8 The results of each verification shall be retained in a format defined or referenced in the Software Verification Plan. (k1=0.6917, sayfa=28, satır=20-21)
+
+- 6.2.4.9 The Software Verification Plan shall address the following: a) the selection of verification strategies and techniques (to avoid undue complexity in the assessment of the verification and testing, preference shall be given to the selection of techniques which are in themselves readily analysable); b) the selection and documentation of verification activities; c) the evaluation of verification results gained; d) the evaluation of the safety and robustness requirements; e) the roles and responsibilities of the personnel involved in the verification process; f) the degree of the functional based test coverage required to be achieved; g) the structure and content of each verification step, especially for the software requirements verification (7.2.4.22), software architecture and design verification (7.3.4.41, 7.3.4.42), software components verification (7.4.4.13), software source code verification (7.5.4.10) and software integration verification (7.6.4.13) in a way that facilitates review against the Software Verification Plan. (k1=0.7461, sayfa=28, satır=22-42)
+
+- 6.2.4.10 A Software Planning Verification Report shall be written, under the responsibility of the Verifier, on the basis of the input documents from 6.2.2. The requirement in 6.2.4.11 refers to the Software Planning Verification Report. (k1=0.7784, sayfa=28, satır=43-45)
+
+- 6.2.4.11 Once the software plans have been established (Software Quality Assurance Plan, Software Configuration Management Plan, Software Verification Plan, Software Validation Plan, and Software Maintenance Plan) verification shall confirm (k1=0.8037, sayfa=28, satır=46-48)
+
+- a) that the software plans meet the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirements in 6.2.4.3 to 6.2.4.9, 6.5.4.4 to 6.5.4.6, 6.3.4.4 to 6.3.4.6 and 9.2.4.6, b) the internal consistency of the software plans, c) the coherency of the software plans. (k1=0.6258, sayfa=29, satır=1-8)
+
+- The results shall be recorded in a Software Planning Verification Report. (k1=0.7237, sayfa=29, satır=9-9)
+
+- 6.2.4.12 Any Software Verification Reports shall be written, under the responsibility of the Verifier, on the basis of the input documents. (k1=0.7705, sayfa=29, satır=10-11)
+
+- These reports can be partitioned for clarity and convenience, and shall follow the Software Verification Plan. (k1=0.6937, sayfa=29, satır=11-12)
+
+- 6.2.4.13 Each Software Verification Report shall document the following: a) the identity and configuration of the items verified, as well as the Verifier names; b) items which do not conform to the specifications; c) components, data, structures and algorithms poorly adapted to the problem; d) detected errors or deficiencies; e) the fulfilment of, or deviation from, the Software Verification Plan (in the event of deviation the Verification Report shall explain whether the deviation is critical or not); f) the correct use of the chosen techniques and measures; g) assumptions if any; h) a summary of the verification results. (k1=0.5233, sayfa=29, satır=14-27)
+
+- 6.3.1.1 The objective of software validation is to demonstrate that the processes and their outputs are such that the software is of the defined software integrity level, fulfils the software requirements and is fit for its intended application. (k1=0.4809, sayfa=29, satır=28-30)
+
+- 6.3.1.2 The main validation activities are to demonstrate by analysis and/or testing that all the software requirements are specified, implemented, tested and fulfilled as required by the applicable software integrity level, and to evaluate the safety criticality of all anomalies and non-conformities based on the results of reviews, analyses and tests. (k1=0.2840, sayfa=29, satır=31-34)
+
+- 6.3.4 Requirements (k1=0.3988, sayfa=29, satır=38-38)
+
+- 6.3.4.1 The Software Validation activities shall be developed and performed, with their results evaluated, by a Validator with an appropriate level of independence as defined in 5.1. (k1=0.6248, sayfa=29, satır=39-40)
+
+- 6.3.4.2 Validation shall be documented with, at least, a Software Validation Plan and a Software Validation Report, as defined in the following. (k1=0.7420, sayfa=30, satır=1-2)
+
+- 6.3.4.3 A Software Validation Plan shall be written, under the responsibility of the Validator, on the basis of the input documents. (k1=0.7711, sayfa=30, satır=3-4)
+
+- 6.3.4.4 The Software Validation Plan shall include a summary justifying the validation strategy chosen. (k1=0.6557, sayfa=30, satır=6-7)
+
+- The justification shall include consideration, according to the required software integrity level, of a) manual or automated techniques or both, b) static or dynamic techniques or both, c) analytical or statistical techniques or both, d) testing in a real or simulated environment or both, e) justification for the involvement in any other role of any person fulfilling a validator role. (k1=0.6703, sayfa=30, satır=7-15)
+
+- 6.3.4.5 The Software Validation Plan shall identify the steps necessary to demonstrate the adequacy of any Software Specification in fulfilling the requirements set out in the System Requirements Specification. (k1=0.7105, sayfa=30, satır=16-18)
+
+- 6.3.4.6 The Software Validation Plan shall identify the steps necessary to demonstrate the adequacy of the Overall Software Test Specification as a test against the Software Requirements Specification. (k1=0.7493, sayfa=30, satır=19-20)
+
+- 6.3.4.7 A Software Validation Report shall be written, under the responsibility of the Validator, on the basis of the input documents. (k1=0.7568, sayfa=30, satır=21-22)
+
+- Requirements from 6.3.4.8 to 6.3.4.11 refer to the Software Validation Report. (k1=0.6003, sayfa=30, satır=23-23)
+
+- 6.3.4.8 The results of the validation shall be documented in the Software Validation Report. (k1=0.7241, sayfa=30, satır=24-24)
+
+- 6.3.4.9 The Validator shall check that the verification process is complete. (k1=0.7012, sayfa=30, satır=25-25)
+
+- 6.3.4.10 The Software Validation Report shall fully state the software baseline that has been validated. (k1=0.6680, sayfa=30, satır=26-27)
+
+- 6.3.4.11 The Validation Report shall clearly identify any known deficiencies in the software and the impact these may have on the use of the software. (k1=0.6597, sayfa=30, satır=28-29)
+
+- 6.3.4.12 The Validator shall be empowered to require or perform additional audits, reviews, analyses and tests. (k1=0.6817, sayfa=30, satır=30-31)
+
+- 6.3.4.13 The software shall only be released for operation after authorization by the Validator. (k1=0.7088, sayfa=30, satır=32-32)
+
+- 6.3.4.14 Simulation and modelling may be used to supplement the validation process. (k1=0.6314, sayfa=30, satır=33-33)
+
+- 6.4.1.1 To evaluate the extent to which the lifecycle processes and their outputs are such that the software meets the specified requirements for SIL 1 to SIL 4 and to form a judgement as to whether the software is fit for its intended purpose. (k1=0.5578, sayfa=30, satır=34-36)
+
+- 6.4.1.2 For Basic Integrity, requirements of this standard shall be fulfilled but no assessment will be required. (k1=0.4703, sayfa=30, satır=37-38)
+
+- 6.4.3 Output documents (k1=0.2529, sayfa=31, satır=3-3)
+
+- 6.4.4 Requirements (k1=0.4321, sayfa=31, satır=4-4)
+
+- 6.4.4.1 The assessment of the software shall be carried out by an Assessor who is independent as described in 5.1.2.6 and 5.1.2.7. 6.4.4.2 Software with a Software Assessment Report from another Assessor does not have to be an object of a new assessment. (k1=0.6495, sayfa=31, satır=5-8)
+
+- The Assessor shall check that the software is fit for its intended use within the intended environment, and that the former assessment stated the software has achieved a safety integrity level at least equal to the required level. (k1=0.6553, sayfa=31, satır=8-10)
+
+- 6.4.4.3 The Assessor shall have access to all project-related documentation throughout the development process. (k1=0.7211, sayfa=31, satır=11-12)
+
+- 6.4.4.4 A Software Assessment Plan shall be written, under the responsibility of the Assessor, on the basis of the input documents from 6.4.2. Where appropriate, an existing documented generic Software Assessment Plan or procedure may be used. (k1=0.7243, sayfa=31, satır=13-15)
+
+- The requirement in 6.4.4.5 refers to the Software Assessment Plan. (k1=0.6244, sayfa=31, satır=15-16)
+
+- 6.4.4.5 The Software Assessment Plan shall address the following topics: a) scope of the assessment; b) activities throughout the assessment process and their sequential link to engineering activities; c) documents to be taken into consideration; d) statements on pass/fail criteria and the way to deal with non-conformance cases; e) requirements with regard to content and form of the Software Assessment Report. (k1=0.5957, sayfa=31, satır=17-23)
+
+- 6.4.4.6 The Assessor shall assess that the software of the system is fit for its intended purpose and responds correctly to safety issues derived from the System Requirements Specification. (k1=0.6300, sayfa=31, satır=24-25)
+
+- 6.4.4.7 The Assessor shall assess if an appropriate set of techniques from Annex A, suitable for the intended lifecycle phase, has been selected and applied in accordance to the required software integrity level. (k1=0.6302, sayfa=31, satır=26-28)
+
+- Moreover, the Assessor shall consider the extent to which each technique from Annex A is applied, i.e. whether it is applied to all or to only part of the software, and also look for evidence that it is properly applied. (k1=0.6450, sayfa=31, satır=29-31)
+
+- 6.4.4.8 The Assessor shall assess the configuration and change management system and the evidences on its use and application. (k1=0.6294, sayfa=31, satır=32-33)
+
+- 6.4.4.9 The Assessor shall evaluate the competency of the project staff according to Annex B and shall assess the organization for the software development according to 5.1. 6.4.4.10 For any software addressing safety-related application conditions, the Assessor shall check for noted deviations, non-compliances to requirements and recorded non-conformities if these have (k1=0.6095, sayfa=31, satır=34-37)
+
+- The result shall be stated in the Software Assessment Report. (k1=0.6003, sayfa=32, satır=2-2)
+
+- Safety-related application conditions can be requirements for software development (including development of application data). (k1=0.7056, sayfa=32, satır=3-4)
+
+- 6.4.4.12 The Assessor shall agree the scope and contents of the Software Validation Plan. (k1=0.6274, sayfa=32, satır=7-7)
+
+- This agreement shall also make a statement concerning the presence of the Assessor during testing. (k1=0.6188, sayfa=32, satır=7-8)
+
+- 6.4.4.13 The Assessor may carry out audits and inspections (e.g. witnessing tests) throughout the entire development process. (k1=0.5817, sayfa=32, satır=9-10)
+
+- The Assessor may ask for additional verification and validation work. (k1=0.5294, sayfa=32, satır=10-10)
+
+- 6.4.4.14 A Software Assessment Report shall be written under the responsibility of the Assessor. (k1=0.6124, sayfa=32, satır=12-12)
+
+- 6.4.4.15 The Software Assessment Report shall meet the requirements of the Software Assessment Plan and provide a conclusion and recommendations. (k1=0.6448, sayfa=32, satır=14-15)
+
+- 6.4.4.16 The Assessor shall record his/her activities as a consistent base for the Software Assessment Report. (k1=0.6385, sayfa=32, satır=16-17)
+
+- These shall be summarized in the Software Assessment Report. (k1=0.6667, sayfa=32, satır=17-17)
+
+- 6.4.4.17 The Assessor shall identify and evaluate any non-conformity with the requirements of this document and judge the impact on the final result. (k1=0.6591, sayfa=32, satır=18-19)
+
+- These non-conformities and their judgments shall be listed in the Software Assessment Report. (k1=0.5869, sayfa=32, satır=19-20)
+
+- 6.5.4 Requirements (k1=0.3600, sayfa=32, satır=31-31)
+
+- 6.5.4.1 All the plans shall be issued at the beginning of the project and updated during the lifecycle. (k1=0.5978, sayfa=32, satır=32-32)
+
+- 6.5.4.2 The organizations taking part in the software development shall implement and use a Quality Assurance System, to support the requirements of this document. (k1=0.7340, sayfa=32, satır=33-34)
+
+- 6.5.4.3 A Software Quality Assurance Plan shall be written on the basis of the input documents from 6.5.2. The requirements from 6.5.4.4 to 6.5.4.6 refer to the Software Quality Assurance Plan. (k1=0.8205, sayfa=32, satır=35-37)
+
+- 6.5.4.4 A Software Quality Assurance Plan shall be written and shall be specific to the project. (k1=0.8245, sayfa=32, satır=38-38)
+
+- It shall implement the requirements in 6.5.4.5. (k1=0.7671, sayfa=32, satır=38-39)
+
+- 6.5.4.5 As a minimum, the following items shall be specified or referenced in the Software Quality Assurance Plan. a) Definition of the lifecycle model: 1) activities and elementary tasks consistent with the plans, e.g. Safety Plan, that have been established at the System level; 2) entry and exit criteria of each activity; 3) inputs and outputs of each activity; 4) major quality activities; 5) the entity responsible for each activity. b) Documentation structure. c) Documentation control: 1) roles involved for writing, checking and approval; 2) scope of distribution; 3) archiving. d) Tracking and tracing of deviations. e) Techniques and measures chosen from Table A.2, Table A.3, Table A.4 and Table A.9. The selected combination shall be justified as a set satisfying 4.8, 4.9 and 4.10. Some of the Software Quality Assurance Plan required information may be contained in other documents, such as a separate Software Configuration Management Plan, a Software Maintenance Plan, a Software Verification plan and a Software Validation Plan. (k1=0.7198, sayfa=33, satır=1-20)
+
+- The subclauses of the Software Quality Assurance Plan shall reference the documents in which the information is contained. (k1=0.7454, sayfa=33, satır=20-21)
+
+- In any case the content of each subclause of the Software Quality Assurance Plan shall be specified either directly or by reference to another document. (k1=0.7295, sayfa=33, satır=21-23)
+
+- The referenced documents shall be reviewed in order to ensure they provide all the required information and that they fully address the requirements of this standard. (k1=0.7039, sayfa=33, satır=24-25)
+
+- 6.5.4.6 Quality assurance activities, actions, documents, etc. required by all normative subclauses of this document shall be specified or referenced in the Software Quality Assurance Plan and tailored to the specific project. (k1=0.6027, sayfa=33, satır=26-28)
+
+- 6.5.4.7 Intentionally left blank (k1=0.4236, sayfa=33, satır=29-29)
+
+- 6.5.4.8 Intentionally left blank (k1=0.2999, sayfa=33, satır=30-30)
+
+- 6.5.4.9 Each planning document shall have a paragraph specifying details about its own updating throughout the project: frequency, responsibility, method. (k1=0.5503, sayfa=33, satır=31-32)
+
+- 6.5.4.10 Each software document and deliverable shall be placed under configuration control from the time of its first release. (k1=0.6785, sayfa=33, satır=33-34)
+
+- 6.5.4.11 Changes to all items under Configuration Management Control shall be authorized and recorded. (k1=0.7075, sayfa=33, satır=35-36)
+
+- 6.5.4.12 In addition to software development, the Configuration Management System shall also cover the software development environment used during the full lifecycle. (k1=0.6055, sayfa=33, satır=37-38)
+
+- This extension, necessary for the reproducibility of the development and for the maintenance activities, shall include all the tools, translators, data and test files, parameterization files, and supporting hardware platforms. (k1=0.5342, sayfa=34, satır=1-3)
+
+- 6.5.4.13 The supplier shall establish, document and maintain procedures for control of the external suppliers, including — methods and relevant records to ensure that software provided by external suppliers adheres to established requirements. (k1=0.6327, sayfa=34, satır=4-7)
+
+- Previously developed software shall be compliant with the required software integrity level and dependability. (k1=0.7099, sayfa=34, satır=7-8)
+
+- New software shall be developed and maintained in conformity with the Software Quality Assurance Plan of the supplier or with a specific Software Quality Assurance Plan prepared by the external supplier in accordance with the Software Quality Assurance Plan of the supplier, — methods and relevant records to ensure that the requirements provided to the external supplier are adequate and complete. (k1=0.7791, sayfa=34, satır=8-13)
+
+- 6.5.4.14 Traceability to requirements shall be an important consideration in the validation of the system and means shall be provided to allow this to be demonstrated throughout all phases of the lifecycle. (k1=0.7953, sayfa=34, satır=14-16)
+
+- 6.5.4.15 Within the context of this document, and to a degree appropriate to the specified software integrity level, traceability shall particularly address a) traceability of requirements to the design or other objects which fulfil them, b) traceability of design objects to the implementation objects which instantiate them, c) traceability of requirements and design objects to the tests (component, integration, overall test) and analyses that verify them. (k1=0.7758, sayfa=34, satır=17-25)
+
+- Traceability shall be the subject of configuration management. (k1=0.7509, sayfa=34, satır=26-26)
+
+- 6.5.4.16 In special cases, e.g. pre-existing software or prototyped software, traceability may be established after the implementation and/or documentation of the code, but prior to verification/validation. (k1=0.7145, sayfa=34, satır=27-33)
+
+- In these cases, it shall be shown that verification/validation is as effective as it would have been with traceability over all phases. (k1=0.7084, sayfa=34, satır=33-34)
+
+- 6.5.4.17 Objects of requirements, design or implementation that cannot be adequately traced shall be demonstrated to have no bearing upon the safety or integrity of the system. (k1=0.6607, sayfa=34, satır=35-36)
+
+- 6.5.4.18 Where different parts of a specific software development are being undertaken by separate and distinct organizations there shall be a clear definition of the tasks being undertaken by each organization. (k1=0.6399, sayfa=34, satır=37-39)
+
+- The documentation produced by each organization shall provide sufficient references to the documentation of the other participating organizations for an understanding of the overall software development. (k1=0.6161, sayfa=34, satır=39-41)
+
+- The referenced documentation shall be available. (k1=0.5661, sayfa=34, satır=41-41)
+
+- The sub-contractor organization shall apply the requirements of this standard to the extent of the software development activities in which it takes part. (k1=0.4878, sayfa=34, satır=42-44)
+
+- The complexity of the development should not obscure the tasks and responsibilities of the contributing organizations. (k1=0.6076, sayfa=34, satır=45-46)
+
+- Where more than one distinct organization contributes to the development of the software, a description of the overall software development including a definition of the organizational interfaces between the involved parties should be contained in the Software Quality Assurance Plan. (k1=0.5889, sayfa=34, satır=46-49)
+
+- 6.6.4 Requirements (k1=0.4250, sayfa=35, satır=14-14)
+
+- 6.6.4.1 The Change Management Process shall define at least the following aspects: a) the documentation needed for problem reporting and/or corrective actions, with the aim of giving feedback to the responsible management; b) analysis of the information collected in the problem reports to identify its causes; c) the practices to be followed for reporting, tracking and resolving problems identified during the development phase and during software maintenance; d) the specific organizational responsibilities with regard to development and software maintenance; e) how to apply controls to ensure that corrective actions are taken and that they are effective; f) impact analysis of the effect of the changes on the software component under development or already delivered; g) impact analysis shall state the re-verification, re-validation and re-assessment necessary for the change; h) where multiple changes are applied, the impact analysis shall consider the cumulative impact; Several changes might cumulatively require a complete re-test. i) authorization before implementation. (k1=0.5120, sayfa=35, satır=15-35)
+
+- 6.6.4.2 All changes shall initiate a return to an appropriate phase of the lifecycle. (k1=0.5426, sayfa=36, satır=1-1)
+
+- All subsequent phases shall then be carried out in accordance with the procedures specified for the specific phases in accordance with the requirements in this document. (k1=0.4723, sayfa=36, satır=1-3)
+
+- 6.7.3 Output documents Tools validation report (when needed, see 6.7.4.4). (k1=0.4194, sayfa=36, satır=18-19)
+
+- 6.7.4 Requirements (k1=0.3594, sayfa=36, satır=20-20)
+
+- 6.7.4.1 Software tools shall be selected as a part of the software development activities. (k1=0.6550, sayfa=36, satır=21-21)
+
+- Appropriate tools to support the development of software should be used in order to increase the integrity of the software by reducing the likelihood of introducing or not detecting faults during the development. (k1=0.6224, sayfa=36, satır=22-24)
+
+- The selected tools should be able to cooperate. (k1=0.5447, sayfa=36, satır=39-39)
+
+- Tools shall be selected and demonstrated to be compatible with the needs of the application. (k1=0.5700, sayfa=36, satır=42-42)
+
+- The availability of suitable tools to supply the services that are necessary over the whole lifetime of the software shall be considered. (k1=0.6246, sayfa=36, satır=43-44)
+
+- 6.7.4.2 The selection of the tools in classes T2 used for SIL 1 to SIL 4 and T3 used for SIL 1 to SIL 4 shall be justified (see 7.3.4.12). (k1=0.6801, sayfa=37, satır=1-2)
+
+- The justification shall include the identification of potential failures which can be injected into the tools output and the measures to avoid or handle such failures. (k1=0.6713, sayfa=37, satır=2-3)
+
+- 6.7.4.3 All tools in classes T2 used for SIL 1 to SIL 4 and T3 shall have a specification or manual which clearly defines the behaviour of the tool and any instructions or constraints on its use. (k1=0.6498, sayfa=37, satır=4-5)
+
+- 6.7.4.4 For each tool in class T3 used for SIL 1 to SIL 4, evidence shall be available that the output of the tool conforms to the specification of the output or failures in the output are detected. (k1=0.6245, sayfa=37, satır=6-7)
+
+- Evidence shall be based on one or more of the following techniques. a) a suitable combination of history of successful use, for which the following conditions apply: — It has been confirmed and periodically checked by analysis, examination and provision of objective evidence that the tool is suitable for the purpose for which it is to be used. — There is sufficient qualitative evidence from previous use to show that the output of the tool can be trusted, including a suitable combination of documented history of successful use (project and applications realized, list of anomalies, identification of successive versions). b) tool validation as specified in 6.7.4.5, c) tool diversity, which is typically obtained by using one of the possibilities below: — Use of two diverse tools to perform the same function, with comparison of their outputs. — Use one tool to perform the function and feed its output into a diverse tool which regenerates the input data provided to the first tool, with comparison of the original and regenerated input data. — Use one tool to perform the function and subject its output to verification of results by an independent tool, which is diverse from the first tool because it works in accordance with different principles, for example a rule-checking tool to confirm that the output conforms to all relevant rules (e.g. rules for the positioning of balises). d) compliance with the software integrity levels derived from the risk analysis of the process and procedures including the tools, e) other appropriate methods for avoiding or handling failures introduced by tools (e.g. verification of tool output). (k1=0.6165, sayfa=37, satır=7-31)
+
+- As an example the use of a non-trusted compiler can be justified as follows. (k1=0.5774, sayfa=37, satır=32-32)
+
+- The evidence listed for T3 can also be used for T2 tools in judging the correctness of their results. (k1=0.4622, sayfa=37, satır=44-44)
+
+- The need for such judgement can arise based on the results of the tool justification as described in subclause 6.7.4.2. (k1=0.5482, sayfa=37, satır=45-46)
+
+- 6.7.4.5 If tool validation is selected as evidence to fulfil (k1=0.4943, sayfa=38, satır=1-1)
+
+- 6.7.4.4, the results of tool validation shall be documented covering the following results: a) a record of the validation activities; b) the version of the tool manual being used; c) the tool functions being validated; d) tools and equipment used to perform the tool validation; e) the results of the validation activity; the documented results of validation shall state either that the software has passed the validation or the reasons for its failure; f) test cases and their results for subsequent analysis; g) discrepancies between expected and actual results. (k1=0.5186, sayfa=38, satır=1-15)
+
+- 6.7.4.6 Intentionally left blank 6.7.4.7 Intentionally left blank 6.7.4.8 Intentionally left blank 6.7.4.9 For each tool in class T3 used for SIL 1 to SIL 4, where automatic code generation or similar automatic translation takes place, the suitability of the automatic translator for safety-related software development shall be evaluated at the point in the development lifecycle where development support tools are selected. (k1=0.5481, sayfa=38, satır=16-22)
+
+- 6.7.4.10 Configuration management shall ensure that for tools in classes T2 used for SIL 1 to SIL 4 and T3, only justified versions are used. (k1=0.5892, sayfa=38, satır=23-24)
+
+- 6.7.4.11 For tools in classes T2 used for SIL 1 to SIL 4, and T3, each new version of a tool that is used shall be justified. (k1=0.6515, sayfa=38, satır=25-26)
+
+- This justification may rely on evidence provided for an earlier version if sufficient evidence is provided that a) the functional differences (if any) will not affect tool compatibility with the rest of the toolset, b) the new version is unlikely to contain significant new, unknown faults. (k1=0.6047, sayfa=38, satır=26-31)
+
+- Evidence that the new version is unlikely to contain significant new unknown faults can be based on a credible identification of the changes made, and on an analysis of the verification and validation actions performed. (k1=0.5056, sayfa=38, satır=32-34)
+
+- 6.7.4.12 The relation between the tool classes and the applicable subclauses is defined within Table 1 — Relation between tool class and applicable subclauses Applicable requirements for SIL 1 to SIL 4 Applicable requirements for Basic 6.7.4.1, 6.7.4.2, 6.7.4.3, 6.7.4.10, 6.7.4.11 6.7.4.1, 6.7.4.2, 6.7.4.3, 6.7.4.4, 6.7.4.5, 6.7.4.9, 6.7.4.10, 6.7.4.11 6.7.4.1, 6.7.4.3, 6.7.4.10, 6.7.4.11 Table 1. class T1 T2 T3 (k1=0.4560, sayfa=38, satır=35-46)
+
+- 7.1.2 Requirements 7.1.2.1 To the extent required by the software integrity level, the requirements related to documents listed in Table A.1 shall be fulfilled. (k1=0.4432, sayfa=39, satır=5-7)
+
+- 7.1.2.2 The sequence of deliverable documents as they are described in Table A.1 reflects an ideal linear waterfall model. (k1=0.4321, sayfa=39, satır=8-9)
+
+- Phases can overlap but verification and validation activities shall demonstrate the consistency of inputs and outputs (documents and software) within and between the phases. (k1=0.4094, sayfa=39, satır=11-12)
+
+- 7.2.1 Objectives 7.2.1.1 To describe a complete set of requirements for the software meeting all System and Safety Requirements and provide a comprehensive set of documents for each subsequent phase. (k1=0.3380, sayfa=39, satır=16-18)
+
+- 7.2.1.2 To describe the Overall Software Test Specification. (k1=0.2951, sayfa=39, satır=19-19)
+
+- 7.2.4 Requirements (k1=0.4630, sayfa=39, satır=22-22)
+
+- 7.2.4.1 A Software Requirements Specification shall be written, under the responsibility of the Requirements Manager, on the basis of the input documents from 7.2.2. The requirements from 7.2.4.2 to 7.2.4.15 refer to the Software Requirements Specification. (k1=0.7298, sayfa=39, satır=23-25)
+
+- 7.2.4.2 The Software Requirements Specification shall express the required properties of the software being developed. (k1=0.5912, sayfa=40, satır=1-2)
+
+- These properties shall include a) functionality (including capacity and response time performance), b) robustness and maintainability, c) safety (including safety-related functions and their associated safety integrity levels), d) efficiency, e) usability, f) portability. (k1=0.6803, sayfa=40, satır=2-11)
+
+- 7.2.4.3 The software integrity level shall be derived as defined in Clause 4 and recorded in the Software Requirements Specification. (k1=0.7253, sayfa=40, satır=12-13)
+
+- 7.2.4.4 The Software Requirements Specification shall be expressed and structured in such a way that it is a) complete, clear, precise, unequivocal, verifiable, maintainable and feasible, b) traceable back to all the input documents. (k1=0.7427, sayfa=40, satır=14-18)
+
+- 7.2.4.5 The Software Requirements Specification shall include modes of expression and descriptions which are understandable to the responsible personnel involved in the lifecycle of the software. (k1=0.6941, sayfa=40, satır=19-20)
+
+- 7.2.4.6 The Software Requirements Specification shall identify and document or reference all interfaces with any other system, either within or outside the equipment under control, including operators, wherever a direct connection exists or is planned. (k1=0.6826, sayfa=40, satır=21-23)
+
+- 7.2.4.7 All relevant modes of operation shall be detailed in the Software Requirements Specification. (k1=0.6836, sayfa=40, satır=24-24)
+
+- 7.2.4.8 All relevant modes of behaviour of the programmable electronics, in particular failure behaviour, shall be documented or referenced (e.g. system level documentation) in the Software Requirements Specification. (k1=0.6880, sayfa=40, satır=25-27)
+
+- 7.2.4.9 Any constraints between the hardware and the software shall be documented or referenced (e.g. system level documentation) in the Software Requirements Specification. (k1=0.6695, sayfa=40, satır=28-29)
+
+- 7.2.4.10 To the extent required by the description of system documentation, the Software Requirements Specification shall consider the software self-checking and the hardware checking by the software. (k1=0.6262, sayfa=40, satır=30-32)
+
+- 7.2.4.11 The Software Requirements Specification shall include requirements for the periodic testing of functions to the extent required by the safety requirements. (k1=0.6119, sayfa=40, satır=34-35)
+
+- 7.2.4.12 The Software Requirements Specification shall include requirements to enable all functions to be testable during overall system operation to the extent required by the System Requirements Specification. (k1=0.7522, sayfa=40, satır=36-38)
+
+- 7.2.4.13 All functions to be performed by the software shall be clearly identified in the Software Requirements Specification, including the required software integrity level. (k1=0.7534, sayfa=40, satır=39-40)
+
+- 7.2.4.14 The Software Requirements Specification shall explicitly identify any functions that can be configured by application data. (k1=0.7005, sayfa=40, satır=41-42)
+
+- If the Software Requirements Specification defines any such functions, the software is considered “configurable by application data”. (k1=0.7064, sayfa=40, satır=42-43)
+
+- 7.2.4.15 The Software Requirements Specification shall be supported by techniques and measures from Table A.2, as chosen in the Software Quality Assurance Plan (see 6.5.4.5). (k1=0.7570, sayfa=40, satır=44-45)
+
+- 7.2.4.16 An Overall Software Test Specification shall be written, under the responsibility of the Tester, on the basis of the Software Requirements Specification. (k1=0.7964, sayfa=40, satır=46-47)
+
+- 7.2.4.17 The Overall Software Test Specification shall be a description of the tests to be performed on the completed software. (k1=0.7595, sayfa=41, satır=2-3)
+
+- 7.2.4.18 To the extent required by the software integrity level, the Overall Software Test Specification shall apply techniques and measures from Table A.7, as chosen in the Software Verification Plan (see 6.2.4.5). (k1=0.7499, sayfa=41, satır=4-6)
+
+- 7.2.4.19 The Overall Software Test Specification shall identify for each required function the test cases including a) the required input signals with their sequences and their values, b) the anticipated output signals with their sequences and their values, c) the test success criteria, including performance and quality aspects. d) evidence that the software behaves in an appropriate manner when the interface is subjected to inputs which are out of specification (only necessary if not performed during software integration test, see 7.3.4.32). (k1=0.7851, sayfa=41, satır=7-17)
+
+- 7.2.4.20 A Software Requirements Verification Report shall be written, under the responsibility of the Verifier, on the basis of Specification, Overall Software Test Specification and Software Quality Assurance Plan. (k1=0.7353, sayfa=41, satır=18-21)
+
+- Requirements from 7.2.4.21 to 7.2.4.22 refer to the Software Requirements Verification Report. (k1=0.6523, sayfa=41, satır=22-22)
+
+- 7.2.4.21 The Software Requirements Verification Report shall be written in accordance with the generic requirements established for all the Verification Reports (see 6.2.4.13). (k1=0.8000, sayfa=41, satır=23-24)
+
+- 7.2.4.22 Once the Software Requirements Specification has been established, verification shall address a) the adequacy of the Software Requirements Specification in fulfilling the requirements set out in the System Requirements Specification and the Software Quality Assurance Plan, b) that the Software Requirements Specification meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirements in 7.2.4.2 to 7.2.4.15, c) the adequacy of the Overall Software Test Specification as a test against the Software d) the definition of any additional activity in order to demonstrate the correct coverage of not testable requirements, e) the internal consistency of the Software Requirements Specification, f) the adequacy of the Software Requirements Specification in fulfilling or taking into account the constraints between hardware and software. (k1=0.8124, sayfa=41, satır=25-43)
+
+- The results shall be recorded in a Software Requirements Verification Report. (k1=0.7820, sayfa=41, satır=44-44)
+
+- 7.3.1 Objectives 7.3.1.1 To develop a software architecture that achieves the requirements of the software. (k1=0.4740, sayfa=41, satır=45-46)
+
+- 7.3.1.2 To identify and evaluate the significance of hardware/software interactions for safety. (k1=0.2964, sayfa=41, satır=47-47)
+
+- 7.3.1.3 To choose a design method if one has not been previously defined. (k1=0.3053, sayfa=41, satır=48-48)
+
+- 7.3.1.4 To design software of a defined software integrity level from the input documents. (k1=0.3817, sayfa=42, satır=1-1)
+
+- 7.3.1.5 To ensure that the resultant system and its software will be readily testable from the outset. (k1=0.5044, sayfa=42, satır=2-2)
+
+- As verification and test will be a critical element in the validation, particular consideration shall be given to verification and test needs throughout the implementation. (k1=0.6232, sayfa=42, satır=3-4)
+
+- Input documents 7.3.3 Output documents 7.3.4 Requirements 7.3.4.1 To the extent required by the software integrity level (see Table A.1) a Software Architecture Specification shall be written, under the responsibility of the Designer, on the basis of the Software Requirements Specification. (k1=0.6620, sayfa=42, satır=5-10)
+
+- Requirements from 7.3.4.2 to 7.3.4.14 refer to the Software Architecture Specification. (k1=0.6031, sayfa=42, satır=11-11)
+
+- 7.3.4.2 The proposed software architecture shall be established and detailed in the Software Architecture Specification. (k1=0.6910, sayfa=42, satır=12-13)
+
+- 7.3.4.3 The Software Architecture Specification shall consider the feasibility of achieving the Software Requirements Specification at the required software integrity level. (k1=0.6898, sayfa=42, satır=14-15)
+
+- The goal is to minimize the size and complexity of the safety part of the application. (k1=0.6023, sayfa=42, satır=16-16)
+
+- 7.3.4.4 The Software Architecture Specification shall identify, analyse and detail the significance of all hardware/software interactions. (k1=0.6115, sayfa=42, satır=17-18)
+
+- 7.3.4.5 The Software Architecture Specification shall identify all software components and for these components identify a) whether these components are new or existing, b) whether these components have been previously validated and if so their validation conditions, c) the software integrity level of the component. (k1=0.6801, sayfa=42, satır=19-24)
+
+- 7.3.4.6 Software components shall a) cover a defined subset of software requirements, b) be clearly identified and independently versioned inside the configuration management system. (k1=0.7509, sayfa=42, satır=25-27)
+
+- 7.3.4.7 The use of pre-existing software shall be subject to the following restrictions. a) For all software integrity levels the following information shall clearly be identified and documented: (k1=0.6929, sayfa=42, satır=28-30)
+
+- — the requirements that the pre-existing software is intended to fulfil; — the assumptions about the environment of the pre-existing software; — interfaces with other parts of the software. b) For all software integrity levels the pre-existing software shall be included in the validation process of the whole software. c) For software integrity levels SIL 3 or SIL 4, the following precautions shall be taken: — an analysis of possible failures of the pre-existing software and their consequences on the whole software shall be carried out; — a strategy shall be defined to detect failures of the pre-existing software and to protect the system from these failures; — the verification and validation process shall ensure 1) that the pre-existing software fulfils the allocated requirements, 2) that failures of the pre-existing software are detected and the system where the pre- existing software is integrated into is protected from these failures, 3) that the assumptions about the environment of the pre-existing software are fulfilled. d) The pre-existing software shall be accompanied by a sufficiently precise (e.g. limited to the used functions) and complete description (i.e. functions, constraints and evidence). (k1=0.6516, sayfa=43, satır=1-20)
+
+- The description shall include hardware and/or software constraints of which the Designer and the Tester shall be aware and take into consideration during application. (k1=0.6658, sayfa=43, satır=20-22)
+
+- Statistical evidence may be used in the validation strategy of the pre-existing software. (k1=0.5269, sayfa=43, satır=25-25)
+
+- 7.3.4.8 The use of existing verified software components developed according to this document in the design is to be preferred wherever possible. (k1=0.5975, sayfa=43, satır=26-27)
+
+- 7.3.4.9 Where the software consists of components of different software integrity levels then all of the software components shall be managed as belonging to the highest of these levels unless there is evidence of non-interference between the higher software integrity level components and the lower software integrity level components. (k1=0.6123, sayfa=43, satır=28-31)
+
+- Software parts related to the control of non-interference shall be managed as belonging to the highest of these integrity levels. (k1=0.6484, sayfa=43, satır=31-32)
+
+- This evidence shall be recorded in the Software Architecture Specification. (k1=0.6523, sayfa=43, satır=32-33)
+
+- Non-interference means freedom from adverse interference with the safety requirements to be implemented by the software under consideration. (k1=0.6175, sayfa=43, satır=34-35)
+
+- Evidence of non-interference should address both spatial and temporal domains in relation with the safety requirements to be implemented by the software under consideration: — Spatial: the safety related data used by one component should not be changed by another component with different software integrity level. — Temporal: one software component should not cause another component with different software integrity level to function unsafely by taking up too much of the available processor execution time, or by unduly using a shared resource of some kind. (k1=0.5821, sayfa=43, satır=36-42)
+
+- Such evidence should demonstrate the control of sources of interference including, at least: — Timing and execution (i.e. respect of timing, respect of program sequence); (k1=0.5823, sayfa=43, satır=43-44)
+
+- — Data access (i.e. protection against read/write violations); — Exchange of information (i.e. integrity, authenticity, sequence and timeliness of exchanged data); — Shared use of Hardware resources (i.e. CPU, hardware peripherals, memories); — Capability to trigger relevant safe state in time when an adverse interference is detected should be demonstrated. (k1=0.5819, sayfa=44, satır=1-5)
+
+- The set of measures taken to control the sources of interference should be analysed to justify their completeness. (k1=0.6575, sayfa=44, satır=6-7)
+
+- 7.3.4.10 The Software Architecture Specification shall describe the strategy for the software development to the extent required by the software integrity level (see Table A.3). (k1=0.7448, sayfa=44, satır=8-9)
+
+- The Software Architecture Specification shall be expressed and structured in such a way that it is a) complete, consistent, clear, precise, unequivocal, verifiable, testable, maintainable and feasible, b) traceable back to the Software Requirements Specification. (k1=0.7142, sayfa=44, satır=9-13)
+
+- 7.3.4.11 Measures for handling faults shall be included in the Software Architecture Specification in order to achieve the balance between the fault avoidance and fault handling strategies. (k1=0.7217, sayfa=44, satır=14-15)
+
+- 7.3.4.12 The Software Architecture Specification shall justify that the techniques, measures and tools chosen form a set which satisfies the Software Requirements Specification at the required software integrity level. (k1=0.7112, sayfa=44, satır=16-18)
+
+- 7.3.4.13 A rigid separation between the generic software and the application data shall be enforced, i.e. it shall be possible to recompile and update either the software or the application data without needing to update the other, unless there has been a change to the defined interface between the software and the application data. (k1=0.7031, sayfa=44, satır=19-22)
+
+- Likewise, the applications specific data shall be separated from the application-generic data. (k1=0.7107, sayfa=44, satır=22-23)
+
+- 7.3.4.14 The Software Architecture Specification shall apply techniques and measures from Table A.3, as chosen in the Software Quality Assurance Plan (see 6.5.4.5). one of the goals to be considered within architecture definition is to balance size and complexity (k1=0.6807, sayfa=44, satır=24-26)
+
+- 7.3.4.15 Intentionally left blank (k1=0.6294, sayfa=44, satır=27-27)
+
+- 7.3.4.16 Prototyping may be used in any phase to elicit requirements or to obtain a more detailed view on requirements and their consequences. (k1=0.5562, sayfa=44, satır=28-29)
+
+- 7.3.4.17 Code from a prototype may be used in the target system only if it is demonstrated that the code and its development and documentation fulfils the requirements of this document. (k1=0.6887, sayfa=44, satır=30-31)
+
+- 7.3.4.18 A Software Interface Specification for all Interfaces between the components of the software and the boundary of the overall software shall be written, under the responsibility of the Designer, on the basis of the Software Requirements Specification and the Software Architecture Specification. (k1=0.7292, sayfa=44, satır=32-34)
+
+- For software that is configurable by application data, the Software Interface Specification shall address the application data. (k1=0.6624, sayfa=44, satır=35-36)
+
+- 7.3.4.19 The description of interfaces shall address a) pre/post conditions, b) definition and description of all boundary values for all specified data, c) behaviour when the boundary value is exceeded, (k1=0.5238, sayfa=44, satır=40-43)
+
+- d) behaviour when the value is at the boundary, e) for time-critical input and output data: 1) time constraints and requirements for correct operation, 2) management of exceptions. f) allocated memory for the interface buffers and the mechanisms to detect that the memory cannot be allocated or all buffers are full, where applicable, g) existence of synchronization mechanisms between functions (see e). (k1=0.4632, sayfa=45, satır=1-9)
+
+- All data from and to the interfaces shall be defined for the whole range of values defined by the type of the data, including the ranges which are not used when processed by the functions: h) definition and description of all equivalence classes for all specified data and each software function using them, i) definition of unused or forbidden equivalence classes. (k1=0.5002, sayfa=45, satır=10-15)
+
+- 7.3.4.20 To the extent required by the software integrity level (see Table A.1), a Software Design Specification shall be written, under the responsibility of the Designer, on the basis of the Software Requirements Specification, the Software Architecture Specification and the Software Interface Specification. (k1=0.6114, sayfa=45, satır=21-24)
+
+- 7.3.4.21 The input documents shall be available, although not necessarily finalized, prior to the start of the design process. (k1=0.5888, sayfa=45, satır=26-27)
+
+- 7.3.4.22 The Software Design Specification shall describe the software design based on a decomposition into components with each component having a Software Component Design Specification and a Software Component Test Specification. (k1=0.6371, sayfa=45, satır=28-30)
+
+- For software that is configurable by application data, the Software Design Specification shall address the interfaces between the software and the application data, to the extent that these interfaces have not already been considered in the Software Architecture Specification and Software Interface Specification. (k1=0.6548, sayfa=46, satır=1-4)
+
+- The software shall be designed to detect corrupted application data where this is feasible. (k1=0.7296, sayfa=46, satır=5-5)
+
+- 7.3.4.24 The Software Design Specification shall apply to the extent required by the software integrity level techniques and measures from Table A.4, as chosen in the Software Quality Assurance Plan (see 6.5.4.5). (k1=0.7559, sayfa=46, satır=6-8)
+
+- 7.3.4.25 A suitable programming language shall be selected regarding the criteria in Table A.15. The term programming language is not limited to textual languages but also includes diagrammatical or modelling languages. (k1=0.7142, sayfa=46, satır=9-11)
+
+- 7.3.4.26 Coding standards shall be developed and specify a) good programming practice, as defined by Table A.12, b) measures to avoid or detect errors which can be made during application of the language and are not detectable during the verification (see 7.5 and 7.6). (k1=0.6058, sayfa=46, satır=12-15)
+
+- Such failures are derived by analysis over all features of the language, c) procedures for source code documentation. (k1=0.6337, sayfa=46, satır=15-17)
+
+- 7.3.4.27 The selection of a coding standard shall be justified to the extent required by the software integrity level (see Table A.4 and Table A.12). (k1=0.7096, sayfa=46, satır=18-19)
+
+- 7.3.4.28 The coding standards shall be used for the development of all software and be referenced in the Software Quality Assurance Plan. (k1=0.7133, sayfa=46, satır=20-21)
+
+- 7.3.4.29 In accordance with the required software integrity level the design method chosen shall possess features that facilitate a) abstraction, modularity and other features which control complexity, b) the clear and precise expression of 1) functionality, 2) information flow between components, 3) sequencing and time related information, 4) concurrency, 5) data structure and properties, c) human comprehension, d) verification and validation, e) software maintenance. (k1=0.7063, sayfa=46, satır=22-34)
+
+- 7.3.4.30 A Software Integration Test Specification shall be written, under the responsibility of the Tester on the basis of the Software Requirements Specification, the Software Architecture Specification, the Software Design Specification and the Software Interface Specifications. (k1=0.6633, sayfa=46, satır=35-37)
+
+- The requirements from 7.3.4.31 to 7.3.4.33 refer to the Software Integration Test Specification. (k1=0.6156, sayfa=46, satır=38-38)
+
+- 7.3.4.31 The Software Integration Test Specification shall be written in accordance with the generic requirements established for a Test Specification (see 6.1.4.4). (k1=0.6727, sayfa=46, satır=39-40)
+
+- 7.3.4.32 The Software Integration Test Specification shall address the following: a) it shall be shown that each software component provides the specified interfaces for the other components by executing the components together; b) it shall be shown that the software behaves in an appropriate manner when the interface is subjected to inputs which are out of specification; c) the required input data with their sequences and their values shall be the basis of the test cases; d) the anticipated output data with their sequences and their values shall be the basis of the test cases; e) it shall be shown which results of the component test (see 7.5.4.5 and 7.5.4.7) are intended to be reused for the software integration test. (k1=0.7570, sayfa=47, satır=1-15)
+
+- 7.3.4.33 The Software Integration Test Specification shall apply techniques and measures from Table A.6, as chosen in the Software Verification Plan (see 6.2.4.5). (k1=0.7599, sayfa=47, satır=16-17)
+
+- 7.3.4.34 To the extent required by the software integrity level (see Table A.1), a Software/Hardware Integration Test Specification shall be written, under the responsibility of the Tester, on the basis of the system documentation, the Software Requirements Specification, the Software Architecture Specification and the Software Design Specification. (k1=0.7146, sayfa=47, satır=18-21)
+
+- The requirements from 7.3.4.35 to 7.3.4.40 refer to the Software/Hardware Integration Test Specification. (k1=0.6210, sayfa=47, satır=22-23)
+
+- 7.3.4.35 A Software/Hardware Integration Test Specification should be created early in the development lifecycle, in order that integration testing may be properly directed and that particular design or other integration needs may be suitably provided for. (k1=0.6453, sayfa=47, satır=24-26)
+
+- Depending upon the size of the system, the Software/Hardware Integration Test Specification may be subdivided during development into a number of child documents and be naturally added to, as the hardware and software designs evolve and the detailed needs of integration test become clearer. (k1=0.6713, sayfa=47, satır=26-29)
+
+- 7.3.4.36 The Software/Hardware Integration Test Specification shall distinguish between those activities which can be carried out by the supplier on his premises and those that require access to the user's site. (k1=0.7474, sayfa=47, satır=30-32)
+
+- 7.3.4.37 To the extent required by the software integrity level (see Table A.1), the Software/Hardware Integration Test Specification shall address the following: a) it shall be shown that the software runs in a proper way on the hardware using the hardware via the specified hardware interfaces; b) it shall be shown that the software can handle hardware faults as required; c) the required timing and performance shall be demonstrated; d) the required input data with their sequences and their values shall be the basis of the test cases; e) the anticipated output data with their sequences and their values shall be the basis of the test cases; f) it shall be shown which results of the component test (see 7.5.4.5) and of the software integration test (see 7.6.4.3) are intended to be reused for the software/hardware integration test. (k1=0.7371, sayfa=47, satır=33-49)
+
+- 7.3.4.38 The Software/Hardware Integration Test Specification shall document the following: a) test cases and test data; b) types of tests to be performed; (k1=0.7262, sayfa=47, satır=50-54)
+
+- c) test environment including tools, support software and configuration description; d) test criteria on which the completion of the test will be judged. (k1=0.5699, sayfa=48, satır=1-4)
+
+- 7.3.4.39 The Software/Hardware Integration Test Specification shall be written in accordance with the generic requirements established for a Test Specification (see 6.1.4.4). (k1=0.7058, sayfa=48, satır=5-6)
+
+- 7.3.4.40 The Software/Hardware Integration Test Specification shall apply to the extent required by the software integrity level techniques and measures from Table A.6, as chosen in the Software Verification Plan (see 6.2.4.5). (k1=0.7180, sayfa=48, satır=7-9)
+
+- 7.3.4.41 To the extent required by the software integrity level (see Table A.1), a Software Architecture and Design Verification Report shall be written, under the responsibility of the Verifier, on the basis of the Software Requirements Specification, Software Architecture Specification, Software Design Integration Test Specification and Software/Hardware Integration Test Specification. (k1=0.7091, sayfa=48, satır=10-14)
+
+- The requirements from 7.3.4.42 to 7.3.4.44 refer to the Software Architecture and Design Verification Report. (k1=0.6068, sayfa=48, satır=15-16)
+
+- 7.3.4.42 The Software Architecture and Design Verification Report shall be written in accordance with the generic requirements established for a Verification Report (see 6.2.4.13). (k1=0.7053, sayfa=48, satır=17-18)
+
+- 7.3.4.43 After the Software Architecture, Interface and Design Specifications have been established, verification shall address a) the internal consistency of the Software Architecture, Interface and Design Specifications, b) the adequacy of the Software Architecture, Interface and Design Specifications in fulfilling the Software Requirements Specification with respect to consistency and completeness, c) that the Software Architecture Specification meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.16 as well as the specific requirements in 7.3.4.1 to 7.3.4.14, d) that the Software Interface Specification meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.16 as well as the specific requirements in 7.3.4.18 to 7.3.4.19, e) that the Software Design Specification meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.16 as well as the specific requirements in 7.3.4.20 to 7.3.4.24, f) the adequacy of the Software Architecture Specification and the Software Design Specification in taking into account the hardware and software constraints. (k1=0.7161, sayfa=48, satır=19-40)
+
+- The results shall be recorded in a Software Architecture and Design Verification Report. (k1=0.7204, sayfa=48, satır=41-41)
+
+- 7.3.4.44 After the Software Integration and Software/Hardware Integration Test Specifications have been established, verification shall address a) that the Software Integration Test Specification meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.16, as well as the specific requirements in 7.3.4.30 to 7.3.4.33, b) that the Software/Hardware Integration Test Specification meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.16, as well as the specific requirements in (k1=0.7367, sayfa=48, satır=42-51)
+
+- 7.3.4.40. The results shall be recorded in a Software Architecture and Design Verification Report. (k1=0.7346, sayfa=48, satır=51-52)
+
+- 7.4.1 Objectives 7.4.1.1 To develop a software component design that achieves the requirements of the Software Design Specification to the extent required by the software integrity level (see Table A.1 and Table A.20). (k1=0.4836, sayfa=49, satır=1-4)
+
+- 7.4.1.2 To develop a software component test specification that achieves the requirements of the Software Component Design Specification to the extent required by the software integrity level (see Table A.1). (k1=0.4607, sayfa=49, satır=5-7)
+
+- 7.4.4.1 For each component, a Software Component Design Specification shall be written to the extent required by the software integrity level (see Table A.1), under the responsibility of the Designer, on the basis of the Software Design Specification. (k1=0.5806, sayfa=49, satır=11-13)
+
+- 7.4.4.2 For each software component, the following information shall be available — author, — configuration history, and — short description. (k1=0.6305, sayfa=49, satır=15-18)
+
+- The configuration history shall include a precise identification of the current and all previous versions of the component, specifying the version, date and author, and a description of the changes made from the previous version. (k1=0.6535, sayfa=49, satır=19-21)
+
+- 7.4.4.3 The Software Component Design Specification shall address a) identification of all lowest software units (e.g. subroutines, methods, procedures) traced back to the upper level, b) their detailed interfaces with the environment and other components with detailed inputs and outputs, c) their software integrity level without any further apportionment within the component itself, d) detailed algorithms and data structures. (k1=0.6675, sayfa=49, satır=22-31)
+
+- Each Software Component Design Specification shall be self consistent and allow transforming into code of the corresponding components. (k1=0.6990, sayfa=49, satır=32-33)
+
+- 7.4.4.4 Each Software Component Design Specification shall be readable, understandable and testable. (k1=0.7075, sayfa=49, satır=34-35)
+
+- 7.4.4.5 The size and complexity of each developed Software Component shall be balanced. (k1=0.7608, sayfa=50, satır=1-1)
+
+- 7.4.4.6 To the extent required by the software integrity level the Software Component Design Specification shall apply techniques and measures from Table A.4, as chosen in the Software Quality Assurance Plan (see 6.5.4.5). (k1=0.7289, sayfa=50, satır=2-4)
+
+- 7.4.4.7 To the extent required by the software integrity level, a Software Component Test Specification shall be written for each component, under the responsibility of the Tester, on the basis of the Software Component Design Specification and the Software Design Specification (see Table A.1). (k1=0.6809, sayfa=50, satır=5-10)
+
+- 7.4.4.8 The Software Component Test Specification shall be written in accordance with the generic requirements established for a Test Specification (see 6.1.4.4). (k1=0.7157, sayfa=50, satır=12-13)
+
+- 7.4.4.9 A Software Component Test Specification shall be produced against which the component shall be tested. (k1=0.7133, sayfa=50, satır=14-15)
+
+- These tests shall show that each component performs its intended function. (k1=0.7063, sayfa=50, satır=15-15)
+
+- The Software Component Test Specification shall define and justify the required criteria and degree of test coverage to the extent required by the software integrity level (see Table A.5 and Table A.21). (k1=0.6608, sayfa=50, satır=15-17)
+
+- Tests shall be designed so as to fulfil three objectives: a) to confirm that the component performs its intended functions; b) to check how the internal parts of the component interact to carry out the intended functions; c) to confirm that all parts of the component are tested. (k1=0.7122, sayfa=50, satır=17-24)
+
+- 7.4.4.10 The Software Component Test Specification shall apply techniques and measures from Table A.5, as chosen in the Software Verification Plan (see 6.2.4.5). (k1=0.6994, sayfa=50, satır=25-26)
+
+- 7.4.4.11 To the extent required by the software integrity level, a Software Component Design Verification Report shall be written, under the responsibility of the Verifier, on the basis of the Software Design Specification, Software Component Design Specification and Software Component Test Specification (see Table A.1). (k1=0.6853, sayfa=50, satır=27-30)
+
+- 7.4.4.12 The Software Component Design Verification Report shall be written in accordance with the generic requirements established for a Verification Report (see 6.2.4.13). (k1=0.6909, sayfa=50, satır=32-33)
+
+- 7.4.4.13 After each Software Component Design Specification has been established, verification shall address a) the adequacy of the Software Component Design Specification in fulfilling the Software Design b) that the Software Component Design Specification meets general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17, as well as the specific requirements in 7.4.4.1 to 7.4.4.6, c) the adequacy of the Software Component Test Specification as a set of test cases for the d) that the Software Component Test Specification meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17, as well as the specific requirements in 7.4.4.7 to 7.4.4.10, e) the decomposition of the Software Design Specification into software components and the Software Component Design Specification with reference to 1) feasibility of the performance required, (k1=0.6957, sayfa=50, satır=34-51)
+
+- The results shall be recorded in a Software Component Design Verification Report. (k1=0.5672, sayfa=51, satır=3-3)
+
+- 7.5.4 Requirements (k1=0.3988, sayfa=51, satır=10-10)
+
+- 7.5.4.1 The Software Source Code shall be written under the responsibility of the Implementer on the basis of the Software Component Design Specification. (k1=0.6640, sayfa=51, satır=11-12)
+
+- 7.5.4.2 The size and complexity of the developed source code shall be balanced. (k1=0.7094, sayfa=51, satır=16-16)
+
+- 7.5.4.3 The Software Source Code shall be readable, understandable and testable. (k1=0.7959, sayfa=51, satır=17-17)
+
+- 7.5.4.4 The Software Source Code shall be placed under configuration control before the commencement of documented testing. (k1=0.7697, sayfa=51, satır=18-19)
+
+- 7.5.4.5 To the extent required by the software integrity level (see Table A.1), a Software Component Test Report shall be written, under the responsibility of the Tester, on the basis of the Software Component Test Specification and the Software Source Code. (k1=0.7190, sayfa=51, satır=20-22)
+
+- 7.5.4.6 The Software Component Test Report shall be written in accordance with the generic requirements established for a Test Report (see 6.1.4.5). (k1=0.6987, sayfa=51, satır=24-25)
+
+- 7.5.4.7 The Software Component Test Report shall include the following features. a) A statement of the test results and whether each component has met the requirements of its Software Component Design Specification. b) A statement of test coverage shall be provided for each component, showing that the required degree of test coverage has been achieved for all required criteria. (k1=0.7234, sayfa=51, satır=26-30)
+
+- 7.5.4.8 To the extent required by the software integrity level (see Table A.1), a Software Source Code Verification Report shall be written, under the responsibility of the Verifier, on the basis of the (k1=0.7129, sayfa=51, satır=31-32)
+
+- 7.5.4.9 The Software Source Code Verification Report shall be written in accordance with the generic requirements established for a Verification Report (see 6.2.4.13). (k1=0.7357, sayfa=52, satır=4-5)
+
+- 7.5.4.10 After the Software Source Code and the Software Component Test Report have been established, verification shall address a) the adequacy of the Software Source Code as an implementation of the Software Component b) determining the correct application of the coding standards, c) that the Software Source Code meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17, as well as the specific requirements in 7.5.4.1 to 7.5.4.4, d) the adequacy of the Software Component Test Report as a record of the tests carried out in accordance with the Software Component Test Specification. (k1=0.7512, sayfa=52, satır=6-17)
+
+- The results shall be recorded in a Software Source Code Verification Report. (k1=0.7284, sayfa=52, satır=18-18)
+
+- 7.6.4 Requirements (k1=0.4020, sayfa=52, satır=27-27)
+
+- 7.6.4.1 The integration of software components shall be the process of progressively combining individual and previously tested components into a composite whole in order that the components interfaces and the assembled software may be adequately proven prior to system integration and system test. (k1=0.6575, sayfa=52, satır=28-31)
+
+- 7.6.4.2 During software/hardware integration any modification or change to the integrated system shall be subject to an impact study which shall identify all components impacted and the necessary reverification activities. (k1=0.6524, sayfa=52, satır=32-34)
+
+- 7.6.4.3 A Software Integration Test Report shall be written, under the responsibility of the Tester, on the basis of the Software Integration Test Specification. (k1=0.6539, sayfa=53, satır=1-2)
+
+- 7.6.4.4 The Software Integration Test Report shall be written in accordance with the generic requirements established for a Test Report (see 6.1.4.5). (k1=0.7169, sayfa=53, satır=4-5)
+
+- 7.6.4.5 A Software Integration Test Report shall be produced as follows: a) a Software Integration Test Report shall be produced stating the test results and whether the objectives and criteria of the Software Integration Test Specification have been met. (k1=0.7451, sayfa=53, satır=6-8)
+
+- If there is a failure, the circumstances for the failure shall be recorded; b) test cases and their results shall be recorded, preferably in machine readable form for subsequent analysis; c) tests shall be repeatable and, if practicable, be performed by automatic means; d) the Software Integration Test Report shall document the identity and configuration of all the items involved. (k1=0.7320, sayfa=53, satır=8-17)
+
+- 7.6.4.6 The Software Integration Test Report shall demonstrate the correct use of the chosen techniques and measures from Table A.6 as a set satisfying 4.8 and 4.9. 7.6.4.7 To the extent required by the software integrity level (see Table A.1), a Software/Hardware Integration Test Report shall be written, under the responsibility of the Tester, on the basis of the Software/Hardware Integration Test Specification. (k1=0.7222, sayfa=53, satır=18-22)
+
+- 7.6.4.8 The Software/Hardware Integration Test Report shall be written in accordance with the generic requirements established for a Test Report (see 6.1.4.5). (k1=0.6986, sayfa=53, satır=24-25)
+
+- 7.6.4.9 A Software/Hardware Integration Test Report shall be produced as follows: a) the Software /Hardware Integration Test Report shall state the test results and whether the objectives and criteria of the Software/Hardware Integration Test Specification have been met. (k1=0.7319, sayfa=53, satır=26-29)
+
+- If there is a failure, the circumstances of the failure shall be recorded; b) test cases and their results shall be recorded, preferably in a machine-readable form for subsequent analysis; c) the Software/Hardware Integration Test Report shall document the identity and configuration of all items involved. (k1=0.7200, sayfa=53, satır=29-36)
+
+- 7.6.4.10 The Software/Hardware Integration Test Report shall demonstrate the correct use of the chosen techniques and measures from Table A.6 as a set satisfying 4.8 and 4.9. 7.6.4.11 To the extent required by the software integrity level (see Table A.1), a Software Integration Verification Report shall be written, under the responsibility of the Verifier, on the basis of the Software and Software/Hardware Integration Test Specifications and the corresponding test reports. (k1=0.7068, sayfa=53, satır=37-41)
+
+- Requirements from 7.6.4.12 to 7.6.4.13 refer to the Software Integration Verification Report. (k1=0.6123, sayfa=53, satır=42-42)
+
+- 7.6.4.12 The Software Integration Verification Report shall be written in accordance with the generic requirements established for a Verification Report (see 6.2.4.13). (k1=0.7187, sayfa=53, satır=43-44)
+
+- 7.6.4.13 After the Software Integration Test Report and the Software/Hardware Integration Test Report have been established, verification shall address a) the adequacy of the Software Integration Test Report as a record of the tests carried out in accordance with the Software Integration Test Specification, (k1=0.7235, sayfa=53, satır=45-49)
+
+- b) whether the Software Integration Test Report meets the requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17, as well as the specific requirements in 7.6.4.3 to 7.6.4.6, c) the adequacy of the Software/Hardware Integration Test Report as a record of the tests carried out in accordance with the Software/Hardware Integration Test Specification, d) whether the Software/Hardware Integration Test Report meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17, as well as the specific requirements in 7.6.4.7 to 7.6.4.10. 7.7.1 Objectives To analyse and test the integrated software and hardware to ensure compliance with the Software Requirements Specification with particular emphasis on the functional and safety aspects according to the software integrity level and to check whether it is fit for its intended application. (k1=0.4416, sayfa=54, satır=1-13)
+
+- 7.7.4 Requirements (k1=0.3351, sayfa=54, satır=17-17)
+
+- 7.7.4.1 An Overall Software Test Report shall be written, under the responsibility of the Tester, on the basis of the Overall Software Test Specification. (k1=0.6627, sayfa=54, satır=18-19)
+
+- 7.7.4.2 The Overall Software Test Report shall be written in accordance with the generic requirements established for a Test Report (see 6.1.4.5). (k1=0.6675, sayfa=54, satır=21-22)
+
+- 7.7.4.3 The Validator shall specify and perform supplementary tests on his discretion or have them performed by the Tester. (k1=0.6996, sayfa=54, satır=23-24)
+
+- 7.7.4.4 The results of all tests and analyses shall be recorded in an Overall Software Test Report. (k1=0.7106, sayfa=54, satır=25-25)
+
+- 7.7.4.5 The software shall be exercised either by connection to real items of hardware or actual systems with which it would interface in operation, or by simulation of input signals and loads driven by outputs. (k1=0.7202, sayfa=54, satır=26-28)
+
+- It shall be exercised under conditions present during normal operation, anticipated occurrences and undesired conditions requiring system action. (k1=0.6936, sayfa=54, satır=28-29)
+
+- Where simulated inputs or loads are used it shall be shown that these do not differ statically or dynamically from the inputs and loads (k1=0.6463, sayfa=54, satır=29-30)
+
+- Where there are differences, the consequences shall be analysed in order to evaluate what kind of tests have to be defined and performed in the real environment and which are still suitable to be performed on the test bench. (k1=0.4864, sayfa=55, satır=1-3)
+
+- 7.7.4.6 A Software Validation Report shall be written, under the responsibility of the Validator, on the basis of the Software Validation Plan. (k1=0.6562, sayfa=55, satır=6-7)
+
+- 7.7.4.7 The Software Validation Report shall be written in accordance with the generic requirements established for the Validation Report (see 6.3.4.7 to 6.3.4.11). (k1=0.7185, sayfa=55, satır=9-10)
+
+- 7.7.4.8 Once integration is finished and overall software testing and analysis are complete, a Software Validation Report shall be produced as follows: a) it shall state whether the objectives and criteria of the Software Validation Plan have been met. (k1=0.7820, sayfa=55, satır=11-14)
+
+- Deviations to the plan shall be recorded and justified; b) it shall give a summary statement on the tests results and whether the whole software on its target machine fulfils the requirements set out in the Software Requirements Specification; c) an evaluation of the test coverage on the requirements of the Software Requirements Specification shall be provided; d) an evaluation of other verification activities in accordance to the Software Verification Plan and Report shall be done together with a check that requirements tracing is fully performed and covered; e) if the Validator produces own test cases not given to the Tester the Software Validation Report shall document these in accordance with 6.3.4.7 to (k1=0.7975, sayfa=55, satır=15-26)
+
+- 7.7.4.9 The Software Validation Report shall contain the confirmation that each combination of techniques or measures selected according to Annex A is appropriate to the defined software integrity level. (k1=0.7903, sayfa=55, satır=27-29)
+
+- It shall contain an evaluation of the overall effectiveness of the combination of techniques and measures adopted, taking account of the size and complexity of the software produced and the actual results of testing, verification and validation activities. (k1=0.7090, sayfa=55, satır=29-31)
+
+- 7.7.4.10 The following shall be addressed in the Software Validation Report: a) documentation of the identity and configuration of the software; b) statement of appropriate identification of technical support software and equipment; c) statement of appropriate identification of simulation models used; d) statement about the adequacy of the Overall Software Test Specification; e) confirmation of the correctness, consistency and adequacy of release notes for the software under consideration; f) collection and keeping track of any deviations found; g) review and evaluation of all deviations in terms of risk (impact); h) a statement that the project has performed appropriate handling of corrective actions in accordance with the change management process and procedures and with a clear identification of any discrepancies found; (k1=0.6789, sayfa=55, satır=32-45)
+
+- i) j) statement of each restriction given by the deviations in a traceable way; a conclusion whether the software is fit for its intended application, taking into account the application conditions and constraints. (k1=0.5472, sayfa=56, satır=1-5)
+
+- 7.7.4.11 Any discrepancies found, including detected errors and non-compliances with this document or with any of the software requirements or plans, as well as constraints and limitations, shall be clearly identified in a separate subclause of the Software Validation Report, evaluated regarding the software integrity level and included in any Release Note which accompanies the delivered software. (k1=0.6040, sayfa=56, satır=6-9)
+
+- 7.7.4.12 A Release Note which accompanies the delivered software shall include: a) information of compatibility between software and hardware; b) all restrictions and conditions for using the software. (k1=0.5910, sayfa=56, satır=10-13)
+
+- A generic software can also be configured by application software which determine the desired response of the system according to its inputs. (k1=0.3829, sayfa=56, satır=23-24)
+
+- For instance, the signalling principles of an interlocking system (e.g. signal management, point management) or configuration of a door control unit (e.g. duration of warning sounds, time before closure) may be implemented by a set of application data. (k1=0.3865, sayfa=56, satır=30-33)
+
+- 8.1.2 The procedures and the tools used for the development of application data shall be appropriate to the system safety integrity level as determined by the function for which they are developed. (k1=0.4487, sayfa=56, satır=38-39)
+
+- 8.1.3 The subclauses below describe the requirements for the initial development of a configurable system and for the subsequent development of each set of application-specific data. (k1=0.4604, sayfa=56, satır=40-41)
+
+- 3) Application conditions of the software and support tools 4) User documentation of the software and support tools 3) Application Architecture and Design 8.4.1 Application development process 8.4.1.1 To the extent required by the software integrity level (see Table A.1), an Application Preparation Plan shall be written, under the responsibility of the Designer, on the basis of the input documents from 8.2. The requirements from 8.4.1.2 to 8.4.1.11 refer to the Application Preparation Plan. (k1=0.7267, sayfa=57, satır=1-8)
+
+- 8.4.1.2 An Application Preparation Plan shall be produced in order to define and detail the application development process, including all the activities, deliverables and roles in charge of them. (k1=0.7416, sayfa=57, satır=9-10)
+
+- The Application Preparation Plan contains the definition of an application development process that can be re-used for a class of specific applications (i.e. for a generic application). (k1=0.7071, sayfa=57, satır=11-12)
+
+- 8.4.1.3 The Application Preparation Plan shall define a documentation structure for the application preparation process. (k1=0.7578, sayfa=57, satır=13-14)
+
+- 8.4.1.4 The Application Preparation Plan shall choose, to the extent required by the software integrity level, techniques and measures from Table A.11. The selected combination shall be justified as a set satisfying 4.8 and 4.9. (k1=0.7683, sayfa=57, satır=15-17)
+
+- 8.4.1.5 The Application Preparation Plan shall specify the procedures and support tools (with their classification based on 6.7) to be used in the application development process. (k1=0.7824, sayfa=57, satır=18-19)
+
+- 8.4.1.6 The Application Preparation Plan shall include verification and validation activities to ensure that the application data are complete, correct and compatible with each other and with the generic application, and to provide evidence that the application conditions of the generic application are met. (k1=0.7387, sayfa=57, satır=20-22)
+
+- These verification and validation activities and evidence can be replaced by verification and validation (k1=0.6917, sayfa=57, satır=23-23)
+
+- 8.4.1.7 The Application Preparation Plan shall include verification and validation activities to ensure that the support tools and the software are compatible with each other and with the specific application, and to provide evidence that their application conditions are met. (k1=0.6945, sayfa=58, satır=3-5)
+
+- 8.4.1.8 For safety-related software a failure analysis shall be carried out covering the application development process, including the support tools and procedures, in order to validate the Application Preparation Plan and to meet the required safety integrity level. (k1=0.7263, sayfa=58, satır=6-8)
+
+- 8.4.1.9 The Application Preparation Plan shall specify the requirements for the independence between staff carrying out verification, validation and preparation tasks according to 5.1. Data preparation activities are carried out by Application Designers. (k1=0.7145, sayfa=58, satır=9-11)
+
+- 8.4.1.10 The Application Preparation Plan shall define a tool class for any hardware or software tools used in the application preparation lifecycle. (k1=0.6753, sayfa=58, satır=12-13)
+
+- 8.4.1.11 Where possible, the Application Preparation Plan shall call for notations for specifying requirements and design which are familiar to applications engineers. (k1=0.6839, sayfa=58, satır=14-15)
+
+- Where new notations are introduced, the necessary user documentation shall be provided, as well as training where appropriate. (k1=0.7274, sayfa=58, satır=15-17)
+
+- 8.4.1.12 An Application Preparation Verification Report shall be written, under the responsibility of the Verifier, on the basis of the input documents from 8.2. The requirement in 8.4.1.13 refers to the Application Preparation Verification Report. (k1=0.7671, sayfa=58, satır=18-20)
+
+- The results shall be recorded in the Application Preparation Verification Report. (k1=0.7732, sayfa=58, satır=28-28)
+
+- 8.4.1.14 The implementation of the Application Preparation Plan shall be verified and validated for each specific application. (k1=0.7233, sayfa=58, satır=29-30)
+
+- 8.4.2 Application requirements specification (k1=0.6707, sayfa=58, satır=31-31)
+
+- 8.4.2.1 An Application Requirements Specification shall be written, under the responsibility of the Requirements Manager, on the basis of the input documents from 8.2. The requirements from 8.4.2.2 to 8.4.2.3 refer to the Application Requirements Specification. (k1=0.6812, sayfa=58, satır=32-34)
+
+- 8.4.2.2 The requirements for the specific application shall include the requirements which are specific to the data of the installation under consideration, as well as a recap or reference to the application conditions of the software and the support tools, and the standards with which the application data shall comply. (k1=0.7062, sayfa=58, satır=35-38)
+
+- 8.4.2.3 The requirements related to the application data processed by the software of the system shall be specified at this stage. (k1=0.7433, sayfa=58, satır=39-40)
+
+- 8.4.2.4 An Application Data Verification Report shall be written, under the responsibility of the Verifier, on the basis of the input documents from 8.2. The requirements in 8.4.2.5, 8.4.4.4, 8.4.4.8 and 8.4.5.5 refer to the Application Data Verification Report. (k1=0.7714, sayfa=58, satır=41-44)
+
+- 8.4.2.5 Once the Application Requirements Specification has been established, verification shall address (k1=0.7444, sayfa=58, satır=45-46)
+
+- a) that the Application Requirements Specification meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirements in 8.4.2.2 to 8.4.2.3, b) the internal consistency of the Application Requirements Specification. (k1=0.6875, sayfa=59, satır=1-6)
+
+- The results shall be recorded in the Application Data Verification Report. (k1=0.7577, sayfa=59, satır=7-7)
+
+- 8.4.3 Architecture and Design The quantity and type of the hardware and software components to be used in the specific application shall be specified. (k1=0.7399, sayfa=59, satır=8-10)
+
+- The location of components and application data in the specific application architecture shall be defined. (k1=0.7353, sayfa=59, satır=10-11)
+
+- The application data processed by the software shall be designed at this stage. (k1=0.7187, sayfa=59, satır=11-12)
+
+- The results of these activities shall be recorded in the output document Application Architecture and Design. (k1=0.6802, sayfa=59, satır=13-14)
+
+- 8.4.4 Application data production (k1=0.4658, sayfa=59, satır=15-15)
+
+- 8.4.4.1 Intentionally left blank (k1=0.4255, sayfa=59, satır=16-16)
+
+- 8.4.4.2 An Application Test Report shall be written, under the responsibility of the Tester, on the basis of the Application Test Specification (see 8.4.4.5). (k1=0.5648, sayfa=59, satır=17-18)
+
+- 8.4.4.3 The Application Test Report shall document the correct and complete execution of the tests defined in Application Test Specification. (k1=0.6852, sayfa=59, satır=20-21)
+
+- 8.4.4.4 To the extent required by the software integrity level (see Table A.1), the Application Data Verification Report shall a) document every activity performed to ensure correctness and completeness of application data and their coherency with application principles and specific application architecture, b) evaluate compatibility of data with conditions from the generic application. (k1=0.7057, sayfa=59, satır=22-26)
+
+- 8.4.4.5 An Application Test Specification shall be written, under the responsibility of the Tester, on the basis of the input documents from 8.2. The requirement in 8.4.4.6 refers to the Application Test Specification. (k1=0.6861, sayfa=59, satır=27-29)
+
+- 8.4.4.6 The Application Test Specification shall specify tests to be carried out at intermediate or final stage of application data preparation, in order to ensure a) coherency and completeness of application data with respect to application principles, b) coherency and completeness of application data with respect to specific application architecture. (k1=0.7063, sayfa=59, satır=30-33)
+
+- 8.4.4.7 Intentionally left blank 8.4.4.8 Once the Application Test Specification has been established, verification shall address a) that the Application Test Specification meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirements in 8.4.4.6, b) the internal consistency of the Application Test Specification. (k1=0.6998, sayfa=59, satır=34-41)
+
+- The results shall be recorded in the Application Data Verification Report. (k1=0.7238, sayfa=59, satır=7-7)
+
+- 8.4.5 Application integration and testing (k1=0.4345, sayfa=60, satır=1-1)
+
+- 8.4.5.1 For some systems the application data can be integrated with the hardware and software for a factory test before installation on the target system. (k1=0.6144, sayfa=60, satır=2-3)
+
+- This may not be necessary where a sufficient degree of confidence can be obtained by other means. (k1=0.7186, sayfa=60, satır=3-4)
+
+- The application shall then be installed on the target system, and integration tests within the complete installation shall be carried out. (k1=0.7309, sayfa=60, satır=4-5)
+
+- Finally the target system shall be commissioned as a fully operational system, and the overall testing of the target system in the complete installation shall be carried out. (k1=0.7070, sayfa=60, satır=5-7)
+
+- The Application Integration Test Report shall document the correct and complete execution of tests defined in the Application Test Specification. (k1=0.7143, sayfa=60, satır=7-9)
+
+- The Application Data Verification Report shall check the completeness and correctness of tests performed on the complete installation. (k1=0.7156, sayfa=60, satır=9-10)
+
+- 8.4.5.2 An Application Integration Test Specification shall be written, under the responsibility of the Tester, on the basis of the input documents from 8.2. The requirement in 8.4.5.3 refers to the Application Integration Test Specification. (k1=0.6865, sayfa=60, satır=11-13)
+
+- 8.4.5.3 The Application Integration Test Specification shall specify tests to be carried out to ensure a) correct integration of application data on hardware and software, if needed, b) correct integration of application data with complete installation. (k1=0.6230, sayfa=60, satır=14-16)
+
+- 8.4.5.4 Intentionally left blank 8.4.5.5 Once the Application Integration Test Specification has been established, verification shall address that the Application Test Specification meets the specific requirements in (k1=0.6103, sayfa=60, satır=20-22)
+
+- 8.4.5.3. The results shall be recorded in the Application Data Verification Report. (k1=0.7086, sayfa=60, satır=22-23)
+
+- 8.4.5.6 An Application Integration Test Report shall be written, under the responsibility of the Tester, on the basis of the Application Integration Test Specification (see 8.4.5.2). (k1=0.7170, sayfa=60, satır=24-25)
+
+- The requirement in 8.4.5.7 refers to the Application Test Report. (k1=0.6184, sayfa=60, satır=26-26)
+
+- 8.4.5.7 The Application Test Report shall document the correct and complete execution of the tests defined in Application Integration Test Specification. (k1=0.6284, sayfa=60, satır=27-28)
+
+- 8.4.6 Application validation and assessment Validation and assessment activities shall audit the performance of each stage of the life-cycle. (k1=0.5792, sayfa=60, satır=29-30)
+
+- 8.4.7.4 All application data and associated documentation shall be subject to the software maintenance requirements specified in 9.2. (k1=0.6463, sayfa=60, satır=37-38)
+
+- 8.4.7.5 All application data and associated documentation shall be placed under configuration management according to the requirements specified in 6.5 and 6.7. The configuration management of application data can be separate from the software part. (k1=0.7329, sayfa=60, satır=39-41)
+
+- 8.4.7.6 The Application Preparation Verification Report shall demonstrate the coverage and enforcement of the application conditions of the software and support tools. (k1=0.7270, sayfa=60, satır=42-43)
+
+- 8.4.7.7 An Application Release Note which accompanies the delivered application data shall be written, under the responsibility of the Designer, on the basis of the input documents from 8.2. The requirement in 8.4.7.8 refers to the Application Release Note. (k1=0.6846, sayfa=61, satır=1-3)
+
+- 8.4.7.8 An Application Release Note shall be provided that defines a) the application conditions which shall be adhered to, b) information of compatibility among software components (including application data) and between software and hardware, c) all restrictions in using the software (see 7.7.4.12). (k1=0.7320, sayfa=61, satır=4-10)
+
+- 8.4.7.9 Once the Application Release Note has been established, verification shall address a) that the Application Release Note meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirement in 8.4.7.8, b) the internal consistency of the Application Release Note. (k1=0.7410, sayfa=61, satır=11-16)
+
+- The results shall be recorded in the Application Preparation Verification Report. (k1=0.6933, sayfa=61, satır=17-17)
+
+- 9.1.4 Requirements (k1=0.3230, sayfa=61, satır=23-23)
+
+- 9.1.4.1 The deployment shall be carried out under the responsibility of the Project Manager. (k1=0.7198, sayfa=61, satır=24-24)
+
+- 9.1.4.2 Before delivering a software release, the software baseline shall be recorded and kept traceable under configuration management control, including pre-existing and previously developed software. (k1=0.6954, sayfa=61, satır=25-27)
+
+- 9.1.4.3 The software release shall be reproducible throughout the baseline lifecycle. (k1=0.6641, sayfa=61, satır=28-28)
+
+- 9.1.4.4 Intentionally left blank (k1=0.3390, sayfa=61, satır=29-29)
+
+- 9.1.4.5 Intentionally left blank (k1=0.4377, sayfa=61, satır=30-30)
+
+- 9.1.4.6 A Software Deployment Manual shall be written on the basis of the input documents from 9.1.2. The requirement in 9.1.4.7 refers to the Software Deployment Manual. (k1=0.5749, sayfa=61, satır=31-33)
+
+- 9.1.4.7 The Software Deployment Manual shall define procedures in order to correctly identify and install a software release. (k1=0.5202, sayfa=62, satır=1-2)
+
+- 9.1.4.8 In case of incremental deployment (i.e. deployment of single components), it is highly recommended for SIL 3 and SIL 4, and recommended for SIL 1 and SIL 2, that the software is designed to include facilities which ensure that activation of incompatible versions of software components is excluded. (k1=0.5582, sayfa=62, satır=3-6)
+
+- 9.1.4.9 Configuration management shall ensure that no harm results from the co-presence of different versions of the same software components where it cannot be avoided. (k1=0.6402, sayfa=62, satır=7-8)
+
+- The change control procedures shall ensure that any amendment to the generic software may only be installed after it has been established that either the revised software is compatible with the original application data or the application data have been revised. (k1=0.6897, sayfa=62, satır=9-11)
+
+- 9.1.4.10 A rollback procedure (i.e. capability to return to the previous release) shall be available when installing a new software release. (k1=0.7015, sayfa=62, satır=12-13)
+
+- 9.1.4.11 The software shall have embedded self-identification mechanisms, allowing its identification at the loading process and after loading into the target. (k1=0.6529, sayfa=62, satır=14-15)
+
+- The self-identification mechanism should indicate version information for the software and any configuration data as well as the product identity. (k1=0.5562, sayfa=62, satır=15-16)
+
+- 9.1.4.12 A Deployment Record shall be written on the basis of the input documents from 9.1.2. The requirement in 9.1.4.13 refers to the Deployment Record. (k1=0.6271, sayfa=62, satır=19-20)
+
+- 9.1.4.13 A Deployment Record shall give evidence that intended software has been loaded, by inspection of the embedded self-identification mechanisms (see 9.1.4.11). (k1=0.6716, sayfa=62, satır=21-22)
+
+- This record shall be stored among the delivered system related documents like other verifications and is part of the commissioning and acceptance. (k1=0.6602, sayfa=62, satır=22-24)
+
+- 9.1.4.14 The deployed software shall be traceable to delivered installations. (k1=0.5944, sayfa=62, satır=25-25)
+
+- 9.1.4.15 Diagnostic information shall be provided by the software, as part of fault monitoring. (k1=0.6352, sayfa=62, satır=28-28)
+
+- 9.1.4.16 A Deployment Verification Report shall be written, under the responsibility of the Verifier, on the basis of the input documents from 9.1.2. Requirements from 9.1.4.17 to 9.1.4.19 refer to the Deployment Verification Report. (k1=0.7388, sayfa=62, satır=29-31)
+
+- 9.1.4.17 Once the Software Deployment Manual has been established, verification shall address a) that the Software Deployment Manual meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirements in 9.1.4.7, b) the internal consistency of the Software Deployment Manual. (k1=0.7492, sayfa=62, satır=32-38)
+
+- 9.1.4.18 Once the Deployment Record has been established, verification shall address a) that the Deployment Record meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirements in 9.1.4.13, b) the internal consistency of the Deployment Record. (k1=0.6614, sayfa=62, satır=39-44)
+
+- 9.1.4.19 Intentionally left blank (k1=0.5214, sayfa=62, satır=45-45)
+
+- 9.1.4.20 Measures shall be included in the software package to prevent or detect errors occurring during storage, transfer, transmission or duplication of executable code or data. (k1=0.3733, sayfa=62, satır=46-47)
+
+- 9.2.4.2 For any software integrity level, the supplier shall, before starting work on any change, decide whether the modifications are to be considered as major or minor in order to decide if the existing maintenance methods for the system are adequate. (k1=0.4594, sayfa=63, satır=14-16)
+
+- The decision shall be justified and recorded by the supplier and submitted to the validator. (k1=0.6838, sayfa=63, satır=16-17)
+
+- For SIL 1 to SIL 4, it shall also be submitted to the Assessor’s evaluation. (k1=0.7689, sayfa=63, satır=17-18)
+
+- The Assessor shall record the evaluation and its result in the Software Assessment Report. (k1=0.7539, sayfa=63, satır=18-19)
+
+- 9.2.4.3 Maintenance should be carried out under consideration of the guidelines on software maintenance contained in ISO/IEC/IEEE 90003:2018 [19], (k1=0.7341, sayfa=63, satır=20-21)
+
+- 9.2.4.4 Maintainability shall be designed as an inherent aspect of the software, in particular by following the requirements of 7.3, 7.4 and 7.5. (k1=0.7396, sayfa=63, satır=22-23)
+
+- 9.2.4.5 A Software Maintenance Plan shall be written on the basis of the input documents from 9.2.2. The requirement 9.2.4.6 refers to the Software Maintenance Plan. (k1=0.7760, sayfa=63, satır=24-25)
+
+- 9.2.4.6 Procedures for the maintenance of software shall be established and recorded in the Software Maintenance Plan. (k1=0.7512, sayfa=63, satır=26-27)
+
+- These procedures shall also address a) control of error reporting, error logs, maintenance records, change authorization and software/system configuration and the techniques and measures in Table A.10, b) verification, validation and, for SIL 1 to SIL 4, assessment of any modification, c) definition of the Authority which approves the changed software, and d) authorization for the modification. (k1=0.7306, sayfa=63, satır=27-33)
+
+- 9.2.4.7 A Software Maintenance Record shall be written on the basis of the input documents from 9.2.2. (k1=0.6899, sayfa=63, satır=34-35)
+
+- The requirement in 9.2.4.8 refers to the Software Maintenance Record. (k1=0.6006, sayfa=64, satır=1-1)
+
+- 9.2.4.8 A Software Maintenance Record shall be established for each software item before its first release, and it shall be maintained. (k1=0.6948, sayfa=64, satır=2-3)
+
+- The Maintenance Record shall include a) references to all the Software Change Records for that software item, b) change impact evaluation, c) test cases, including revalidation and regression testing data, and d) software configuration history. (k1=0.7139, sayfa=64, satır=3-9)
+
+- 9.2.4.9 A Software Change Record shall be written on the basis of the input documents from 9.2.2. The requirement in 9.2.4.10 refers to the Software Change Record. (k1=0.7072, sayfa=64, satır=10-11)
+
+- 9.2.4.10 A Software Change Record shall be established for each maintenance activity. (k1=0.6953, sayfa=64, satır=12-12)
+
+- This record shall include a) the modification or change request, version, nature of fault, required change and source for change, b) an analysis of the impact of the maintenance activity on the overall system, including hardware, software, human interaction and the environment and possible interactions, c) the detailed specification of the modification or change carried out, and d) revalidation, regression testing and re-assessment of the modification or change to the extent required by the software integrity level. (k1=0.6717, sayfa=64, satır=12-23)
+
+- The responsibility for revalidation can vary from project to project, according to the software integrity level. (k1=0.6549, sayfa=64, satır=23-24)
+
+- Also the impact of the modification or change on the process of revalidation can be confined to different system levels (only changed components, all identified affected components, the complete system). (k1=0.6670, sayfa=64, satır=24-26)
+
+- Therefore the Software Validation Plan shall address both problems, according to the software integrity level. (k1=0.7258, sayfa=64, satır=26-27)
+
+- The degree of independence of revalidation shall be the same as that for validation. (k1=0.7631, sayfa=64, satır=27-28)
+
+- 9.2.4.11 A Software Maintenance Verification Report shall be written, under the responsibility of the Verifier, on the basis of the input documents from 9.2.2. Requirements from 9.2.4.12 to 9.2.4.14 refer to the Software Maintenance Verification Report. (k1=0.7839, sayfa=64, satır=29-31)
+
+- 9.2.4.12 Once the Software Maintenance Plan has been established, verification shall address a) that the Software Maintenance Plan meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirements in 9.2.4.6, b) the internal consistency of the Software Maintenance Plan. (k1=0.7734, sayfa=64, satır=32-38)
+
+- 9.2.4.13 Once the Software Maintenance Record has been established, verification shall address a) that the Software Maintenance Record meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirements in 9.2.4.8, b) the internal consistency of the Software Maintenance Record. (k1=0.7383, sayfa=64, satır=39-45)
+
+- 9.2.4.14 Once the Software Change Record has been established, verification shall address a) that the Software Change Record meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17 as well as the specific requirements in 9.2.4.10, b) the internal consistency of the Software Change Record. (k1=0.7155, sayfa=64, satır=46-51)
+
+- 9.2.4.15 The maintenance activities shall be carried out following the Software Maintenance Plan to the extent required by the software integrity level. (k1=0.7306, sayfa=65, satır=1-2)
+
+- 9.2.4.16 The techniques and measures from Table A.10 shall be chosen. (k1=0.7787, sayfa=65, satır=3-3)
+
+- The selected combination shall be justified as a set satisfying 4.8 and 4.9. (k1=0.7233, sayfa=65, satır=3-4)
+
+- 9.2.4.17 Maintenance shall be performed with at least the same level of expertise, tools, documentation, planning and management as for the initial development of the software. (k1=0.7076, sayfa=65, satır=5-6)
+
+- This shall apply also to configuration management, change control, document control, and independence of involved parties. (k1=0.6854, sayfa=65, satır=6-8)
+
+- 9.2.4.18 External supplier control, problem reporting and corrective actions shall be managed with the same criteria specified in the relevant paragraphs of the Software Quality Assurance (6.5) as for new software development. (k1=0.6741, sayfa=65, satır=9-11)
+
+- 9.2.4.19 For each reported problem or enhancement a safety impact analysis shall be made. (k1=0.6679, sayfa=65, satır=12-12)
+
+- 9.2.4.20 For software under maintenance, mitigation actions proportionate to the identified risk shall be taken in order to ensure the overall integrity of the system whilst the reported problems are investigated and corrected. (k1=0.6372, sayfa=65, satır=13-15)
+
+- The recommendation for the usage of the techniques or measures may be different for different lifecycle phases. (k1=0.4274, sayfa=66, satır=11-12)
+
+- Similarly, each technique has the same requirements at software integrity levels 3 and 4. These requirements can be 'M' this symbol means that the use of a technique is mandatory, 'R' '-' this symbol means that the technique or measure is Highly Recommended for this safety integrity level. (k1=0.6587, sayfa=66, satır=15-22)
+
+- If this technique or measure is not used then the rationale for using alternative techniques shall be detailed in the Software Quality Assurance Plan or in another document referenced by the Software Quality Assurance Plan, this symbol means that the technique or measure is Recommended for this safety integrity level. (k1=0.7046, sayfa=66, satır=22-26)
+
+- This is a lower level of recommendation than an 'HR' and such techniques can be combined to form part of a package, this symbol means that the technique or measure has no recommendation for or against being used, this symbol means that the technique or measure is positively Not Recommended for this safety integrity level. (k1=0.7399, sayfa=66, satır=26-31)
+
+- If this technique or measure is used then the rationale behind using it shall be detailed in the Software Quality Assurance Plan or in another document referenced by the Software Quality Assurance Plan. (k1=0.7290, sayfa=66, satır=31-33)
+
+- The combination of techniques or measures are to be stated in the Software Quality Assurance Plan or in another document referenced by the Software Quality Assurance Plan with one or more techniques or measures being selected unless the notes attached to the table makes other requirements. (k1=0.6744, sayfa=66, satır=34-37)
+
+- These notes can include reference to approved techniques or approved combinations of techniques. (k1=0.7193, sayfa=66, satır=37-38)
+
+- If such techniques or combinations of techniques, including all respective mandatory techniques, are used, then the Assessor shall accept them as valid and shall only be concerned that they have been correctly applied. (k1=0.7094, sayfa=66, satır=38-40)
+
+- If a different set of techniques is used and can be justified, then the Assessor may find this acceptable. (k1=0.5912, sayfa=66, satır=40-41)
+
+- This means it is mandatory to do performance testing but it is allowed to apply a technique that is not mentioned in Table A.18, if the rationale for using alternative techniques can be given. (k1=0.3926, sayfa=67, satır=6-8)
+
+- Systems configured by application data 31. Application Architecture and Design Software deployment Software maintenance Software assessment R R R - R R - R R R R R R R - - For Basic Integrity, the content of the software verification plan can be limited to 6.2.4.9 a), b), c), d), f). (k1=0.5203, sayfa=68, satır=1-23)
+
+- 2. Structured methodology D.52 D.13 R R R R R R R R R 1) The Software Requirements Specification shall include a description of the problem in natural language and any necessary formal or semiformal notation. (k1=0.5478, sayfa=69, satır=1-14)
+
+- 2) The table reflects additional requirements for defining the specification clearly and precisely. (k1=0.6221, sayfa=69, satır=15-15)
+
+- One or more of these techniques shall be selected to satisfy the Software Integrity Level being used. (k1=0.4843, sayfa=69, satır=15-16)
+
+- D.52 R R R R 1) Approved combinations of techniques for software integrity levels 3 and 4 are as follows: a) 1, 7, 17, 19 and one from 4, 5, 12 or 18; b) 1, 4, 17, 19 and one from 2, 5, 12, 15 or 18. 2) Approved combinations of techniques for software integrity levels 1 and 2 are as follows: 1, 17, 19 and one from 2, 4, 5, 7, 12, 15 or 18. 3) Some of these issues may be defined at the system level. (k1=0.6479, sayfa=70, satır=1-11)
+
+- 4) Error detecting codes may be used in accordance with the requirements of EN 50159. 5) For Basic Integrity, fully defined interfaces are only highly recommended at the boundary of the overall software. (k1=0.6339, sayfa=70, satır=12-14)
+
+- Table A.9 — Software quality assurance (6.5) 1. Compliant with EN ISO 9001:2015 7. Data Recording and Analysis D.48 D.7 D.58 D.12 R R M M R R R R M M R M M R M M R M M M M M M 1) This table shall be applied to different roles and all phases. (k1=0.4653, sayfa=72, satır=1-31)
+
+- D.65 D.11 D.66 D.27 D.55 D.13 D.28 D.39 D.43 D.51 D.67 D.6 D.22 R - R - - R - - - - R R - R R R R R R R R R R R R 1) For SIL 1-4, modelling guidance shall be defined and used. (k1=0.7122, sayfa=75, satır=1-39)
+
+- This can support the judgment on the confidence gained in testing and the necessity for additional techniques. (k1=0.6335, sayfa=76, satır=37-38)
+
+- 2) For SIL 3 or SIL 4 test coverage at component level should be measured according to the following: — 2 and 3; or — 2 and 4; or — 5 or test coverage at integration level should be measured according to one or more of 2, 3, 4 or 5. 3) Other test coverage criteria can be used, given that this can be justified. (k1=0.6579, sayfa=76, satır=39-45)
+
+- These criteria depend on the software architecture (see Table A.3) and the programming language (see Table A.15). (k1=0.6542, sayfa=76, satır=45-46)
+
+- (normative) Key software roles and responsibilities Table B.1 — Requirements Manager role specification 1. shall be responsible for specifying the software requirements 2. shall actively manage the Software Requirements Specification 3. shall establish and maintain traceability to and from system level requirements 4. shall ensure the specifications and software requirements are under change and configuration management including state, version and authorization status 5. shall ensure consistency and completeness in the Software Requirements Specification (with reference to user requirements and final environment of application) 6. shall develop and maintain the software requirements documents Key competencies: 1. shall be competent in requirements engineering 2. shall be experienced in application’s domain 3. shall be experienced in safety attributes of application’s domain (only for safety-related functions) 4. shall understand the overall role of the system and the environment of application 5. shall understand analytical techniques and outcomes 6. shall understand applicable regulations (k1=0.7151, sayfa=77, satır=1-18)
+
+- Table B.2 — Designer role specification 1. shall transform specified software requirements into acceptable solutions 2. shall own the architecture and downstream solutions 3. shall define or select the design methods and supporting tools 4. shall apply appropriate design principles and standards 5. shall develop component specifications where appropriate 6. shall maintain traceability to and from the specified software requirements 7. shall develop and maintain the design documentation 8. shall ensure design documents are under change and configuration control Key competencies: 1. shall be competent in engineering appropriate to the application area 2. shall be competent in safety design principles (only for safety-related functions) 3. shall be competent in design analysis and design test methodologies 4. shall be able to work within design constraints in a given environment 5. shall be competent in the problem domain 6. shall understand all the constraints imposed by the hardware platform, the operating system and the interfacing systems 7. shall be competent in application engineering for development of application data Table B.3 — Implementer role specification 1. shall transform the design solutions into data/source code/other design representations 2. shall transform source code into executable code/other design representation 3. shall apply safety design principles (only for safety-related functions) 4. shall apply specified data preparation/coding standards 5. shall carry out analysis to verify the intermediate outcome 6. shall integrate software on the target machine 7. shall manage the integration process using the software baselines 8. shall develop and maintain the implementation documents comprising the applied methods, data types, and listings 9. shall maintain traceability to and from design 10. shall maintain the generated or modified data/code under change and configuration control Key competencies: 1. shall be competent in engineering appropriate to the application area 2. shall be competent in the implementation language and supporting tools 3. shall be capable of applying the specified coding standards and programming styles 4. shall understand all the constraints imposed by the hardware platform, the operating system and the interfacing systems 5. shall be competent in various integration approaches/methodologies and be able to identify the most suitable method or combination of methods in a given context (k1=0.6921, sayfa=78, satır=1-38)
+
+- Table B.4 — Tester role specification 1. shall ensure that test activities are planned 2. shall develop the test specification (objectives and cases) 3. shall ensure traceability of test objectives against the specified software requirements and of test cases against the specified test objectives 4. shall ensure that the planned tests are implemented and specified tests are carried out 5. shall identify deviations from expected results and record them in test reports 6. shall communicate deviations with relevant change management body for evaluation and decision 7. shall document the test results and relevant observations in test reports 8. shall select the software test equipment Key competencies: 1. shall be competent in the domain where testing is carried out e.g. software requirements, relevant programming languages, software interfaces, operating systems, data, platform, code. (k1=0.7356, sayfa=79, satır=1-13)
+
+- 2. shall be competent in various test and verification approaches/methodologies and be able to identify the most suitable method in a given context 3. shall be capable of deriving test cases from given specifications 4. shall have analytical thinking ability and good observation skills tending towards the system level perspective Table B.5 — Verifier role specification 1. shall develop a Software Verification Plan (which may include quality issues) stating what needs verification and what type of process (e.g. review, analysis) and test is required as evidence 2. shall check the adequacy (completeness, consistency, correctness, relevance and traceability) of the documented evidence from review, integration and testing with the specified verification objectives 3. shall identify anomalies, evaluate these in risk (impact) terms, record and communicate these to relevant change management body for evaluation and decision 4. shall manage the verification process (review, integration and testing) and ensure independence of activities as required 5. shall develop and maintain records on the verification activities 6. shall develop a Verification Report stating the outcome of the verification activities Key competencies: 1. shall be competent in the domain where verification is carried out e.g. software requirements, data, code. (k1=0.7415, sayfa=79, satır=14-32)
+
+- 2. shall be competent in various verification approaches/methodologies and be able to identify the most suitable method or combination of methods in a given context 3. shall be capable of deriving the types of verification from given specifications 4. shall have analytical thinking ability and good observation skills (k1=0.7360, sayfa=79, satır=33-36)
+
+- Table B.6 — Validator role specification 1. shall develop an understanding of the software’s behaviour within the intended system and environment of application 2. shall develop a validation plan and specify the essential tasks and activities for software validation and, for SIL 1 to SIL 4, agree this plan with the assessor 3. shall review the software requirements against the intended environment/use 4. shall review the evidences of all software development activities to ensure the software fulfils all software requirements 5. shall evaluate the conformity of the software process and the developed software against the requirements of this document including the assigned software integrity level 6. shall review the completeness, correctness, consistency and adequacy of the verification and testing 7. shall check the completeness, correctness, consistency and adequacy of test cases and executed tests 8. shall ensure all validation plan activities are carried out 9. shall review and classify all deviations in terms of risk (impact), records and submits to the body responsible for Change Management and decision making 10. shall give a recommendation on the suitability of the software for intended use and indicate any application constraints as appropriate 11. shall capture deviations from the validation plan 12. shall carry out audits, inspections or reviews on the overall project (as instantiations of the generic development process) as appropriate in various phases of development 13. shall review that developed solutions are traceable to the software requirements 14. shall develop a validation report 15. shall give agreement/disagreement for the release of the software Key competencies: 1. shall be competent in the domain where validation is carried out 2. shall be experienced in safety attributes of application’s domain (only for safety-related functions) 3. shall be competent in various validation approaches/methodologies and be able to identify the most suitable method or combination of methods in a given context 4. shall be capable of deriving the types of validation evidence required from given specifications bearing in mind the intended application 5. shall be capable of combining different sources and types of evidence and synthesize an overall view about fitness for purpose or constraints and limitations of the application 6. shall have analytical thinking ability and good observation skills 7. shall have an understanding of the overall software including its application environment (k1=0.7860, sayfa=80, satır=1-36)
+
+- Table B.7 — Assessor role specification 1. shall develop a system understanding of the software within the intended environment of application 2. shall develop an assessment plan 3. shall evaluate the conformity of the software process and the developed software against the requirements of this document including the assigned SIL 4. shall evaluate the competency of project staff and organization for the software development 5. shall evaluate the verification and validation activities and the supporting evidence 6. shall evaluate the quality management systems adopted for the software development 7. shall evaluate the configuration and change management system and the evidence of its use and application 8. shall identify and evaluate in terms of risk (impact) any deviations from the software requirements in the assessment report 9. shall ensure that the assessment plan is implemented 10. shall carry out safety audits and inspections on the overall development process as appropriate at various phases of development 11. shall give a professional view on the fitness of the developed software for its intended use detailing any constraints, application conditions and observations for risk control as appropriate 12. shall develop an assessment report and maintain records on the assessment process Key competencies: 1. shall be competent in the domain/technologies where assessment is carried out 2. shall have / strive to continually gain sufficient levels of experience in the safety principles and the application of the principles within the application domain 3. shall be competent to check that a suitable method or combination of methods in a given context have been applied 4. shall be competent in understanding the relevant safety, human resource, technical and quality management processes in fulfilling the requirements of this document 5. shall be competent in assessment approaches/methodologies 6. shall have analytical thinking ability and good observation skills 7. shall be capable of combining different sources and types of evidence and synthesize an overall view about fitness for purpose or constraints and limitations on application 8. shall have overall software understanding and perspective including understanding the application environment 9. shall be able to judge the adequacy of all development processes (like quality management, configuration management, validation and verification processes) (k1=0.7575, sayfa=81, satır=1-35)
+
+- Table B.8 — Project Manager role specification 1. shall ensure that the quality management system and independency of roles according to 5.1 are in place for the project and progress is checked against the plans 2. shall allocate sufficient number of competent resources in the project to carry out the essential tasks including safety activities, bearing in mind the requisite independence of roles 3. shall ensure that a suitable validator has been appointed for the project as defined in this document 4. shall be responsible for the delivery and deployment of the software and ensure that safety requirements from the stakeholders are also fulfilled and delivered 5. shall allow sufficient time for the proper implementation and fulfilment of safety tasks 6. shall endorse partial and complete safety deliverables from the development process 7. shall ensure that sufficient records and traceability is maintained in safety related decision making Key competencies: 1. shall understand quality, competencies, organizational and management requirements of this document 2. shall understand the requirements of the safety process (only for safety-related software) 3. shall be able to weigh different options and understand the impact on safety performance of a decision or selected options 4. shall understand the requirements of the software development process 5. shall understand the requirements of other relevant standards Table B.9 — Configuration Manager role specification 1. shall be responsible for the software configuration management plan 2. shall actively manage the configuration management system (including modification and change control) 3. shall establish that all software components are clearly identified and independently versioned inside the configuration management system 4. shall ensure that the Release Notes are published which include incompatible versions of software components, if any Key competencies: 1. shall be competent in software configuration management (including modification and change control) (k1=0.7325, sayfa=82, satır=1-31)
+
+- — reduced tests effort by use of model consistency checks — built-in simulation capabilities — integration with support tools (e.g. traceability) — reuse of pre-existing designs in different context (e.g. different hardware platforms) — increased consistency leading to improved change management and maintainability Models themselves may consist of various hierarchical refinement levels or references to refined models at a lower hierarchical level (e.g. hierarchical structure with black box and white box views for each model element). (k1=0.6330, sayfa=90, satır=1-12)
+
+- Models may be used in most phases of software development to specify the software, to represent its abstract or detailed design, to implement the software components, to verify and integrate them, to validate the software etc. The following sections elaborate on all this, particularly on: — the usage of modelling on the development lifecycle — how modelling can contribute to software assurance, especially on verification and testing activities — the constraints on modelling tools: model editors, automatic code generators, proof engines, model checkers etc. — the impact of modelling on the different phases of software development C.2.3 Modelling – Lifecycle issues and documentation The use of modelling techniques is not supposed to have an impact on the selection of the lifecycle model and the documentation structure for the development of the software. (k1=0.6704, sayfa=90, satır=13-28)
+
+- However, models can better integrate phases together and minimize overlaps between them mainly because one given model may contain the deliverables of several phases of the development, reducing duplication and improving consistency. (k1=0.6351, sayfa=90, satır=28-31)
+
+- 2.4.2 Software testing Models supporting testing activities can be used as the comparison basis for testing (i.e. back-to- back), to generate test cases and to simulate the environment of the software under test (i.e. model- in-the-loop). (k1=0.4870, sayfa=90, satır=42-45)
+
+- For example, the modelling language can be used to express functional, design or safety properties and then prove that those properties hold on the models (requiring, of course, that the model to verify is formally defined). (k1=0.6264, sayfa=91, satır=7-9)
+
+- Verification models can also be defined by the Verifier with an appropriate level of independence as defined in 5.1 to prove that specification, design or implementation models actually behave as expected (model-checking, proof of properties etc.). (k1=0.6410, sayfa=91, satır=9-12)
+
+- Table A.1 can then be applied as is. (k1=0.6139, sayfa=91, satır=24-24)
+
+- C.2.6.2 Software requirements The software specification needs to include a description of the problem in natural language and any necessary formal or semiformal notation complying with the techniques of Table A.2. Modelling techniques of Table A.17 can all be used as modelling notations. (k1=0.6277, sayfa=91, satır=25-28)
+
+- 2.6.4 Component design Most of the modelling techniques of Table A.17 can also be used for software component design. (k1=0.6232, sayfa=92, satır=48-49)
+
+- 7.5.4.2 The size and complexity of the developed source code shall be balanced. (k1=0.5965, sayfa=93, satır=2-3)
+
+- 7.5.4.2 The size and complexity of the developed model shall be balanced. (k1=0.7495, sayfa=93, satır=4-5)
+
+- 7.5.4.3 The Software Source Code shall be readable, understandable and testable. (k1=0.7674, sayfa=93, satır=6-7)
+
+- 7.5.4.3 The model shall be readable, understandable and testable. (k1=0.7803, sayfa=93, satır=8-9)
+
+- 7.5.4.4 The Software Source Code shall be placed under configuration control before the commencement of documented testing. (k1=0.7800, sayfa=93, satır=10-12)
+
+- 7.5.4.4 The model shall be placed under configuration control before the commencement of documented testing. (k1=0.7688, sayfa=93, satır=13-15)
+
+- 7.5.4.10 After the Software Source Code and the Software Component Test Report have been established, verification shall address 7.5.4.10 After the model and the Software Component Test Report have been established, verification shall address a) the adequacy of the Software Source Code as an implementation of the Software b) the correct use of the chosen techniques and measures from Table A.4 as a set satisfying 4.8 and 4.9, c) determining the correct application of the coding standards, d) that the Software Source Code meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17, as well as the specific requirements in 7.5.4.1 to 7.5.4.4, e) the adequacy of the Software Component Test Report as a record of the tests carried out in accordance with the Software Component a) the adequacy of the model as an implementation of the Software Component Design Specification, b) the correct use of the chosen techniques and measures from Table A.4 as a set satisfying 4.8 and 4.9, c) determining the correct application of the modelling standards, d) that the model meets the general requirements for readability and traceability in 5.3.2.7 to 5.3.2.10 and in 6.5.4.14 to 6.5.4.17, as well as the specific requirements in 7.5.4.1 to 7.5.4.4, e) the adequacy of the Software Component Test Report as a record of the tests carried out in accordance with the Software Component Test If the source code is automatically generated and neither modified after generation nor input of analysis, it is no longer necessary to apply the subclauses listed in the table above, as 6.7 would apply for the automatic code generation tool. (k1=0.7475, sayfa=93, satır=16-53)
+
+- The main steps in a machine learning process can be summarized as follows: — Build a training data set; — Build a model to perform the task (usually a program with initially undetermined parameters); — Design an algorithm to train the model to perform the task (i.e. by modifying its parameters to improve its performance). (k1=0.4127, sayfa=94, satır=21-25)
+
+- In the context of applications in the scope of EN 50716, there are four challenges of machine learning which are hard in the sense that it is not yet possible to be confident that they can be solved either by existing techniques or by techniques currently under development. (k1=0.4039, sayfa=95, satır=3-5)
+
+- 4) Adversarial attacks and missing causality: so-called “adversarial attacks”, e.g. small deviations in the picture to be recognized by a ML algorithm where even small changes in the picture can completely change the categorization of the object. (k1=0.3963, sayfa=95, satır=25-27)
+
+- In order to achieve this, the rules of structured programming should be followed, for instance: a) the component control flow should be composed of structured constructs, that is sequences, iterations and selection; b) the components should be small; c) the number of possible paths through a component is small; d) the individual program parts shall be designed so that they are decoupled as far as possible; e) the relation between the input and output parameters should be as simple as possible; f) complex calculations should not be used as the basis of branching and loop decisions; g) branch and loop decisions should be simply related to the component input parameters; h) boundaries between different types of mappings shall be simple. (k1=0.4864, sayfa=96, satır=6-22)
+
+- There are a variety of test conditions which can be applied for avalanche/stress testing. (k1=0.4516, sayfa=96, satır=26-26)
+
+- e) for the extreme cases, all influential factors, as far as is possible, are put to the boundary conditions at the same time. (k1=0.4591, sayfa=97, satır=1-3)
+
+- Under these test conditions the time behaviour of the test object can be evaluated. (k1=0.5683, sayfa=97, satır=4-4)
+
+- The influence of load changes can be observed. (k1=0.6315, sayfa=97, satır=4-5)
+
+- The correct dimension of internal buffers or dynamic variables, stacks etc can be checked. (k1=0.5537, sayfa=97, satır=5-6)
+
+- The tests should cover the boundaries and extremes of the classes. (k1=0.3986, sayfa=97, satır=9-10)
+
+- Test cases should be written to force the output to its limited values. (k1=0.4925, sayfa=97, satır=19-19)
+
+- If output is a sequence of data, for example a printed table, special attention should be paid to the first and the last elements and to lists containing none, 1 and 2 elements. (k1=0.4336, sayfa=97, satır=21-22)
+
+- This may be done globally (for the complete database) or incrementally (changes only between checkpoints). (k1=0.4753, sayfa=97, satır=27-28)
+
+- D.6 Cause consequence diagrams To model, in a diagrammatic form, the sequence of events that can develop in a system as a consequence of combinations of basic events. (k1=0.4857, sayfa=97, satır=31-33)
+
+- It can be regarded as a combination of fault-tree and event-tree analysis. (k1=0.4462, sayfa=98, satır=1-1)
+
+- The graph can contain vertex symbols which describe the conditions for propagation along different branches from the vertex. (k1=0.5367, sayfa=98, satır=4-5)
+
+- Time delays can also be included. (k1=0.6378, sayfa=98, satır=5-6)
+
+- These conditions can also be described with fault trees. (k1=0.6314, sayfa=98, satır=6-6)
+
+- The lines of propagation can be combined with logical symbols, to make the diagram more compact. (k1=0.5935, sayfa=98, satır=6-7)
+
+- The diagrams can be used to compute the probability of occurrence of certain critical consequences. (k1=0.4643, sayfa=98, satır=8-9)
+
+- Many of the questions are of a general nature and the Assessor shall interpret them as seems most appropriate to the particular system being assessed. (k1=0.4708, sayfa=98, satır=12-14)
+
+- As a result there may well be questions in the checklist being used which are not relevant to the system being dealt with and which should be ignored. (k1=0.6258, sayfa=98, satır=16-18)
+
+- Equally there may be a need, for a particular system, to supplement the standard checklist with questions specifically directed at the system being dealt with. (k1=0.6724, sayfa=98, satır=18-19)
+
+- In any case it should be clear that the use of checklists depends critically on the expertise and judgement of the engineer selecting and applying the checklist. (k1=0.6943, sayfa=98, satır=20-21)
+
+- As a result the decisions taken by the engineer, with regard to the checklist(s) selected, and any additional or superfluous questions, should be fully documented and justified. (k1=0.6879, sayfa=98, satır=21-23)
+
+- The objective is to ensure that the application of the checklists can be reviewed and that the same results will be achieved unless different criteria are used. (k1=0.6466, sayfa=98, satır=23-24)
+
+- When extensive justification is necessary this should be done by reference to additional documentation. (k1=0.5968, sayfa=98, satır=25-26)
+
+- Pass, Fail and Inconclusive, or some similar restricted set of tokens should be used to record the results for each question. (k1=0.5572, sayfa=98, satır=26-27)
+
+- The program is analysed to form a directed graph which can be analysed for a) inaccessible code, for instance, unconditional jumps which leaves blocks of code unreachable, b) knotted code, which is well structured code whose control graph is reducible by successive graph reductions to a single node. (k1=0.5116, sayfa=98, satır=33-37)
+
+- Poorly structured code can only be reduced to a knot composed of several nodes. (k1=0.5630, sayfa=98, satır=37-38)
+
+- The analysis can check for a) variables that are read before they are written. (k1=0.3728, sayfa=99, satır=5-6)
+
+- This is normally implemented with a computerized tool where the intended data flows are defined using a structured comment that can be read by the tool. (k1=0.3706, sayfa=99, satır=11-13)
+
+- They do not, and should not, include control information or sequencing information. (k1=0.5406, sayfa=99, satır=25-26)
+
+- Each bubble can be considered as a stand alone black box which, as soon as its inputs are available, transforms them to its outputs. (k1=0.5143, sayfa=99, satır=26-27)
+
+- Each bubble shall represent a distinct transformation – its output should, in some way, be different from its input. (k1=0.3829, sayfa=99, satır=31-32)
+
+- The goals may be directed towards the evaluation of a particular software development method relative to the claims for it, e.g. with respect to defect prevention effectiveness. (k1=0.4199, sayfa=100, satır=4-5)
+
+- During and at the conclusion of the project these records can be analysed to establish a wide variety of information. (k1=0.4012, sayfa=100, satır=17-18)
+
+- This can be avoided by following the principle that data recording should be driven by goals, questions, and metrics of relevance to what is strategically important to the organization. (k1=0.5608, sayfa=100, satır=21-23)
+
+- In order to achieve the desired accuracy, the data recording and validation process should proceed concurrently with the development, e.g. as part of the configuration control process. (k1=0.5482, sayfa=100, satır=24-25)
+
+- Many techniques can be used during programming to check for control or data anomalies. (k1=0.6461, sayfa=101, satır=1-1)
+
+- These can be applied systematically throughout the programming of a system to decrease the likelihood of erroneous data processing. (k1=0.6724, sayfa=101, satır=1-3)
+
+- Two overlapping areas of defensive techniques can be identified. (k1=0.6083, sayfa=101, satır=4-4)
+
+- These shortcomings may be due to plain error of design or coding, or to erroneous requirements. (k1=0.5928, sayfa=101, satır=5-6)
+
+- The following lists some of the defensive techniques: a) variables should be range checked; b) where possible, values should be checked for plausibility; c) parameters to procedures should be type, dimension and range checked at procedure entry. (k1=0.5883, sayfa=101, satır=6-10)
+
+- Read-only and read-write parameters should be separated and their access checked. (k1=0.5631, sayfa=101, satır=13-13)
+
+- Functions should treat all parameters as read-only. (k1=0.6314, sayfa=101, satır=13-14)
+
+- Literal constants should not be write-accessible. (k1=0.5483, sayfa=101, satır=14-14)
+
+- Techniques include the following: a) input variables and intermediate variables with physical significance should be checked for plausibility; b) the effect of output variables should be checked, preferably by direct Observation of associated system state changes; c) the software should check its configuration. (k1=0.4485, sayfa=101, satır=17-25)
+
+- Coding Standards are rules and restrictions on a given programming language to avoid potential faults which can be made when using that language. (k1=0.5315, sayfa=101, satır=33-34)
+
+- Coding standard content should include a) scope and base standard when available, b) procedure for changing the coding standard, c) analysis of the potential faults and recommended treatment, d) restrictions to avoid the faults. (k1=0.5817, sayfa=101, satır=35-40)
+
+- Features which make verification difficult and therefore should be avoided in order to ensure availability and reliability are: a) unconditional jumps excluding subroutine calls; b) recursion; c) pointers, heaps or any type of dynamic variables or objects; d) interrupt handling at source code level; e) multiple entries or exits of loops, blocks or subprograms; f) implicit variable initialization or declaration; g) variant records and equivalence; and h) procedural parameters. (k1=0.6182, sayfa=102, satır=1-13)
+
+- The following features aim at improving availability and reliability: i) All variables used are also defined (Definition of variables before usage) and initialized. j) exception handling k) error detection and recovery through: 1) plausibility check on data input, 2) proper check of loop conditions, 3) identification and correct handling of constraints, 4) errors that “can’t” happen can be recovered from: i) monitoring indexes out of range, ii) monitoring pointers out of range; 5) watchdog to detect: i) Failure of timers, ii) Infinite loops, iii) Blocking. l) information redundancy, check sum / bits on transmitted data to detect failures during transmission; m) information hiding: 1) object orientation techniques; 2) abstract data types; n) functional responses to missing or incorrect data. (k1=0.6215, sayfa=102, satır=14-38)
+
+- Style guidelines deal with issues such as formatting and naming conventions, and although it can be highly subjective, more than anything style affects the readability of your code. (k1=0.4331, sayfa=103, satır=1-2)
+
+- The N versions can run in parallel on separate computers, alternatively all versions can be run on the same computer and the results subjected to an internal vote. (k1=0.5995, sayfa=103, satır=12-13)
+
+- Different voting strategies can be used on the N versions depending on the application requirements. a) If the system has a safe state, then it is feasible to demand complete agreement (all N agree) otherwise a fail-safe output value is used. (k1=0.6201, sayfa=103, satır=13-17)
+
+- For simple trip systems the vote can be biased in the safe direction. (k1=0.6244, sayfa=103, satır=17-18)
+
+- This approach typically uses only two versions (N = 2). b) For systems with no safe state, majority voting strategies can be employed. (k1=0.5289, sayfa=103, satır=18-20)
+
+- For cases where there is no collective agreement, probabilistic approaches can be used in order to maximize the chance of selecting the correct value, for example, taking the middle value, temporary freezing of outputs until agreement returns, etc. This technique does not eliminate residual software design faults, but it provides a measure to detect and mask before they can affect safety. (k1=0.4916, sayfa=103, satır=20-25)
+
+- The logical architecture of the system shall be such that it can be mapped onto a subset of the available resources of the system. (k1=0.4431, sayfa=103, satır=36-37)
+
+- It shall be considered at the first system design stage. (k1=0.5561, sayfa=103, satır=43-43)
+
+- There are two basic possibilities for input partitioning which are a) equivalence classes may be defined on the specification. (k1=0.5235, sayfa=104, satır=8-9)
+
+- The interpretation of the specification may be either input oriented, for example the values selected are treated in the same way or output oriented, for example the set of values leading to the same functional result, and b) equivalence classes may be defined on the internal structure of the program. (k1=0.4737, sayfa=104, satır=9-12)
+
+- Testing experience and intuition combined with knowledge and curiosity about the system under test may add some uncategorized test cases to the designed test case set. (k1=0.5503, sayfa=104, satır=26-27)
+
+- Special values or combinations of values may be error-prone. (k1=0.6427, sayfa=104, satır=27-28)
+
+- Some interesting test cases may be derived from inspection checklists. (k1=0.7115, sayfa=104, satır=28-29)
+
+- It may also be considered whether the system is robust enough. (k1=0.6746, sayfa=104, satır=29-29)
+
+- Can the buttons be pushed on the front-panel too fast or too often? (k1=0.5529, sayfa=104, satır=29-30)
+
+- Found seeded errors —————————— Total number of seeded errors ═ Found real errors —————————— Total number of real errors The detection of all the seeded errors may indicate either that the test case set is adequate, or that the seeded errors were too easy to find. (k1=0.4580, sayfa=105, satır=8-18)
+
+- The limitations of the method are that, in order to obtain any usable results, the error types as well as the seeding positions shall reflect the statistical distribution of real errors. (k1=0.6317, sayfa=105, satır=18-20)
+
+- If error seeding is used, the location of all errors shall be recorded, and the Validator shall ensure that all seeded errors have been removed before the software release. (k1=0.6633, sayfa=105, satır=21-22)
+
+- D.22 Event tree analysis To model, in a diagrammatic form, the sequence of events that can develop in a system after an initiating event, and thereby indicate how serious consequences can occur. (k1=0.5719, sayfa=105, satır=23-25)
+
+- The event tree can be used to compute the probability of the various consequences based on the probability and number of conditions in the sequence. (k1=0.3499, sayfa=105, satır=32-34)
+
+- The complete system development (specification, design, coding and testing) shall be inspected. (k1=0.5304, sayfa=105, satır=39-40)
+
+- Fault detection may be achieved by checks in the value domain or in the time domain on different levels, especially on the physical (e.g. temperature, voltage), logical (error detecting codes), functional (assertions) or external level (plausibility checks). (k1=0.4564, sayfa=107, satır=17-19)
+
+- The results of these checks may be stored and associated with the data affected to allow failure tracking. (k1=0.5212, sayfa=107, satır=19-20)
+
+- Fault diagnosis isolates the smallest subsystem that may be identified. (k1=0.3398, sayfa=107, satır=24-24)
+
+- Many systems can be defined in terms of their states, their inputs, and their actions. (k1=0.4819, sayfa=107, satır=28-28)
+
+- Thus when in state S1, on receiving input I a system might carry out action A and move to state S2. By defining a system's actions for every input in every state we can define a system completely. (k1=0.4966, sayfa=107, satır=28-30)
+
+- Where a system is complicated or has a natural structure this can be reflected in a layered Finite State Machine. (k1=0.4929, sayfa=107, satır=35-36)
+
+- A specification or design expressed as an Finite State Machine can be checked for completeness (the system shall have an action and new state for every input in every state), for consistency (only one state change is defined for each state/input pair) and reachability (whether or not it is possible to get (k1=0.5936, sayfa=107, satır=37-39)
+
+- These are important properties for critical systems and they can be checked. (k1=0.4523, sayfa=108, satır=1-2)
+
+- D.28 Formal methods “Formal Methods” refer to mathematically rigorous techniques and tools for the specification, design and verification of software and hardware systems. “Mathematically rigorous” means that the specifications used in formal methods are well-formed statements in a mathematical logic and that the formal verifications are rigorous deductions in that logic (i.e. each step follows from a rule of inference and hence can be checked by a mechanical process.) The value of formal methods is that they provide a means to symbolically examine the entire state space of a digital design (whether hardware or software) and establish a correctness or safety property that is true for all possible inputs. (k1=0.3716, sayfa=108, satır=10-18)
+
+- Furthermore, even within a particular application domain, different phases of the lifecycle may be best served by different tools and techniques. (k1=0.3853, sayfa=108, satır=32-33)
+
+- It is assumed, that at least part of the system state may be imposed onto the environment, and only part of the system states are influenced (forced) by the environment. (k1=0.3685, sayfa=109, satır=10-12)
+
+- The design then ensures that should there be insufficient resources to carry out all the system functions, then the higher priority functions are carried out in preference to the lower ones. (k1=0.5118, sayfa=109, satır=16-18)
+
+- For example, error and event logging functions may have lower priority than system control functions, in which case system control would continue if the hardware associated with error logging were to fail. (k1=0.4574, sayfa=109, satır=18-20)
+
+- Prior to a modification or enhancement being performed on the software, an analysis shall be undertaken to identify the impact of the modification or enhancement on the software and to also identify the affected software systems and components. (k1=0.4253, sayfa=109, satır=29-31)
+
+- b) all identified affected components are reverified; and c) the complete system is reverified. (k1=0.2831, sayfa=110, satır=1-3)
+
+- Data that is globally accessible to all software components can be accidentally or incorrectly modified by any of these components. (k1=0.5092, sayfa=110, satır=6-7)
+
+- Any changes to these data structures may require detailed examination of the code and extensive modifications. (k1=0.5475, sayfa=110, satır=7-8)
+
+- The key data structures are 'hidden' and can only be manipulated through a defined set of access procedures. (k1=0.4173, sayfa=110, satır=9-10)
+
+- This concept of an abstract data type is directly supported in a number of programming languages, but the basic principle can be applied whatever programming language is used. (k1=0.4885, sayfa=110, satır=16-17)
+
+- D.34 Interface testing To demonstrate that interfaces of subprograms do not contain any errors or any errors that lead to failures in a particular application of the software or to detect all errors that may be relevant. (k1=0.5816, sayfa=110, satır=18-20)
+
+- The most important levels are testing a) all interface variables at their extreme positions, b) all interface variable individually at their extreme values with other interface variables at normal values, c) all values of the domain of each interface variable with other interface variables at normal values, d) all values of all variables in combination (this may only be feasible for small interfaces), e) the specified test conditions relevant to each call of each subroutine. (k1=0.4032, sayfa=110, satır=21-28)
+
+- The execution record can be the sequence of the individual decision-to-decision paths (DDpaths) or the sequence of the individual accesses to arrays, records or volumes, or both. (k1=0.3950, sayfa=111, satır=4-5)
+
+- Hash-coding methods can be used to map the execution sequence onto a single large number or sequence of numbers. (k1=0.5963, sayfa=111, satır=6-7)
+
+- During normal operation the execution path value shall be checked against the stored cases before any output operation occurs. (k1=0.6654, sayfa=111, satır=7-9)
+
+- Since the possible combinations of decision-to-decision paths during one program is very large, it may not be feasible to treat programs as a whole. (k1=0.7013, sayfa=111, satır=10-11)
+
+- In this case, the technique can be applied at component level. (k1=0.5863, sayfa=111, satır=11-12)
+
+- Some of the metrics which can be applied are given below: a) Graph Theoretic Complexity: this measure can be applied early in the lifecycle to assess trade- offs, and is based on the complexity of the program control graph, represented by its cyclomatic number; b) number of ways to activate a certain component (accessibility): the more a component can be accessed, the more likely it is to be debugged; c) Halstead complexity measures: this measure computes the program length by counting the number of operators and operands. (k1=0.3717, sayfa=111, satır=16-24)
+
+- Most methods contain the following rules: a) a module/component shall have a single well-defined task or function to fulfil; b) connections between modules/components shall be limited and strictly defined, coherence in one module/component shall be strong; (k1=0.5114, sayfa=111, satır=33-36)
+
+- c) collections of subprograms shall be built providing several levels of modules/components; d) subprograms shall have a single entry and a single exit only; e) modules/components shall communicate with other modules/components via their interfaces. (k1=0.6668, sayfa=112, satır=1-3)
+
+- Where global or common variables are used they shall be well structured, access shall be controlled and their use shall be justified in each instance; f) all module/component interfaces shall be fully documented; g) any modules/components interface shall contain the minimum number of parameters necessary for the modules/components function; and h) a suitable restriction of parameter number shall be specified, typically 5. D.39 Performance modelling To ensure that the working capacity of the system is sufficient to meet the specified requirements. (k1=0.6177, sayfa=112, satır=4-12)
+
+- For simple systems, an analytic solution may be possible whilst for more complex systems, some form of simulation is required to obtain accurate results. (k1=0.4344, sayfa=112, satır=25-26)
+
+- Before detailed modelling, a simpler 'resource budget' check can be used which sums the resources requirements of all the processes. (k1=0.5852, sayfa=112, satır=27-28)
+
+- Even if the design passes this check, performance modelling may show that excessive delays and response times occur due to resource starvation. (k1=0.3712, sayfa=112, satır=29-30)
+
+- b) whether a measure against the success criteria can be obtained, c) the potential accuracy of such measurements, d) the project stages at which the measurements can be estimated, and e) the project stages at which the measurements can be made. (k1=0.4914, sayfa=113, satır=1-7)
+
+- The main objectives are: a) each performance requirement is associated with at least one measurement; b) where possible, accurate and efficient measurements are selected which can be used as early in the development process as possible; c) essential and optional performance requirements and success criteria are identified and d) where possible, advantage shall be taken of the possibility of using a single measurement for more than one performance requirement. (k1=0.4112, sayfa=113, satır=9-15)
+
+- The simulation may be software only or a combination of software and hardware. (k1=0.6240, sayfa=113, satır=22-22)
+
+- It shall i) provide all the inputs of the system under test which will exist when the system is installed, ii) respond to outputs from the system in a way which faithfully represents the controlled equipment, iii) have provision for operator inputs to provide any perturbations with which the system under test is required to cope. (k1=0.6682, sayfa=113, satır=22-28)
+
+- When software is being tested, the simulation may be a simulation of the target hardware with its inputs and outputs. (k1=0.6183, sayfa=113, satır=29-30)
+
+- The prototype is evaluated against the customer's criteria and the system requirements may be modified in the light of this evaluation. (k1=0.4433, sayfa=113, satır=36-38)
+
+- A second, third or even more alternatives can be provided if desired. (k1=0.4158, sayfa=114, satır=9-9)
+
+- These estimates can be obtained in several ways, for example, comparison with an existing system or the prototyping and bench-marking of time critical systems. (k1=0.3457, sayfa=114, satır=16-17)
+
+- Recovery by re-try can be as complete as a re-boot and a re-start procedure or a small re-scheduling and re-starting task, after a software time-out or a task watchdog action. (k1=0.3589, sayfa=114, satır=21-23)
+
+- In particular, systems or subsystems can be reliably re-built from consistent sets of component versions. (k1=0.3367, sayfa=115, satır=8-9)
+
+- The program elements exercised can vary depending on the level of rigour required: a) Statements: this is the least rigorous test since it is possible to execute all code statements without exercising both branches of a conditional statement; b) Branches: both sides of every branch should be checked. (k1=0.5652, sayfa=115, satır=14-18)
+
+- This may be impractical for some types of defensive code; c) Compound conditions: every condition in a compound conditional branch (i.e. linked by AND/OR) is exercised; d) LCSAJ (Linear Code Sequence And Jump): a linear code sequence and jump is any linear sequence of code statements including conditional jumps terminated by a jump. (k1=0.5902, sayfa=115, satır=18-23)
+
+- Many potential sub-paths will be infeasible due to constraints on the input data imposed by the execution of earlier code. e) Data flow: the execution paths are selected on the basis of data usage for example a path where the same variable is both written and read. f) Call graph: a program is composed of subroutines which may be invoked from other subroutines. (k1=0.5380, sayfa=115, satır=23-28)
+
+- They document how elements of a data flow diagram can be implemented as a hierarchy of program units. (k1=0.3494, sayfa=116, satır=2-3)
+
+- Naturally, deeper levels can be described using the same technique. (k1=0.3528, sayfa=116, satır=13-14)
+
+- This analysis should be capable of discovering all significant component behaviour. (k1=0.5372, sayfa=117, satır=5-6)
+
+- The software component should contain the minimum of structural complexity. (k1=0.6696, sayfa=117, satır=7-7)
+
+- Complicated branching should be avoided. (k1=0.6810, sayfa=117, satır=7-8)
+
+- Loop constraints and branching should (where possible) be simply related to input parameters. (k1=0.6966, sayfa=117, satır=8-9)
+
+- The software component should be divided into appropriately small modules, and the interaction of these modules should be explicit. (k1=0.6657, sayfa=117, satır=9-10)
+
+- Features of the programming language which encourage the above approach should be used in preference to other features which are (allegedly) more efficient, except where efficiency takes absolute priority (e.g. some safety-critical systems). (k1=0.6132, sayfa=117, satır=10-12)
+
+- The programming language chosen should lead to easily verifiable code with a minimum of effort and facilitate program development, verification and maintenance. (k1=0.4251, sayfa=117, satır=15-17)
+
+- Depending on the capabilities of the programming language software errors can be detected rather early by compiler or analysis tools. (k1=0.5258, sayfa=117, satır=23-24)
+
+- Where analysis tools and compiler are not sufficient a coding standard and style guide (see D.15) can be used to avoid software errors. (k1=0.5299, sayfa=117, satır=24-25)
+
+- Based on the activities required by this software standard a programming language should provide The language should be fully and unambiguously defined. (k1=0.6081, sayfa=117, satır=28-29)
+
+- I.e. for each language element it should be exactly defined what will be executed. — Support modular approaches i.e. components, interfaces, scopes (see Tables A.3, A.4 and D.38) — Support commenting e.g. for traceability (see Table A.5) — Strong type system and checking (see Table A.4 and Table A.15) (k1=0.6427, sayfa=117, satır=29-35)
+
+- Typical examples of languages supporting strong type systems and checking are Pascal, Ada and Modula-2. — Support static analysis (see Table A.19) e.g. Boundary Value Analysis, Control Flow Analysis, Data Flow Analysis, Design Reviews — Support Testing (see Tables A.13, A.18) — — Performance Modelling: Avalanche/Stress Testing, Response Timing and Memory In addition to the already referenced features the language should provide for a) block structure, b) translation time checking, c) run time type and array bound checking, and d) parameter checking. (k1=0.4826, sayfa=118, satır=1-14)
+
+- The language should encourage a) the use of small and manageable components, b) restriction of access to data in defined components, c) definition of variable sub-ranges, and d) any other type of error limiting constructs. (k1=0.5729, sayfa=118, satır=15-21)
+
+- In addition, language justification should be performed and based upon: a) support of portability of source code to different operating systems or availability of compiler for different operating systems respectively, b) support of different design methodologies as appropriate for the application e.g. object orientation, state machine, tasking, c) compliance to standards (e.g. ANSI), d) availability of certified compiler, e) no support of, e.g.: 1) dynamic memory allocation, 2) unconditional jumps, (k1=0.6202, sayfa=118, satır=22-31)
+
+- Analysis of the Programming Language Besides defining the functional behaviour of a software a programming language may also provide additional syntax e.g. keywords to enable or facilitate further static analysis to detect typical software errors. (k1=0.4794, sayfa=119, satır=8-11)
+
+- However, a programming language may also provide language elements (e.g. pointers in C) which are prone to software errors. (k1=0.6054, sayfa=119, satır=11-12)
+
+- Hence, as part of the language selection process the language should be analysed. (k1=0.6992, sayfa=119, satır=12-13)
+
+- The results should be used to define the complementing measures in the software development process (e.g. define coding standard and style guide) as outlined above. (k1=0.6808, sayfa=119, satır=13-14)
+
+- The analysis regarding features and vulnerabilities should consider the following aspects: Additional guidance may be found in ISO/IEC TR 24772 series. (k1=0.5566, sayfa=119, satır=15-16)
+
+- The places may be 'marked' or 'unmarked'. (k1=0.3887, sayfa=119, satır=22-22)
+
+- The IEC recommend that a “formal design review shall be conducted for all new products/processes, new applications, and revisions to existing products and manufacturing processes which affect the function, performance, safety, reliability, ability to inspect maintainability, availability, ability to cost, and other characteristics affecting the end product/process, users or bystanders”. (k1=0.3413, sayfa=120, satır=9-12)
+
+- D.57 Intentionally left blank The objective of Traceability is to ensure that all requirements can be shown to have been properly met and that no untraceable material has been introduced. (k1=0.6012, sayfa=120, satır=16-18)
+
+- Traceability to requirements shall be an important consideration in the validation of a system and means shall be provided to allow this to be demonstrated throughout all phases of the lifecycle. (k1=0.7548, sayfa=120, satır=19-20)
+
+- Traceability shall be considered applicable to both functional and non-functional requirements and shall particularly address a) traceability of requirements to the design or other objects which fulfil them, b) traceability of design objects to the implementation objects which instantiate them, c) traceability of requirements and design objects to the operational and maintenance objects required to be applied in the safe and proper use of the system, d) traceability of requirements, design, implementation, operation and maintenance objects, to the verification and test plans and specifications which will determine their acceptability, e) traceability of verification and test plans and specifications to the test or other reports which record the results of their application. (k1=0.7677, sayfa=120, satır=21-35)
+
+- Where requirements, design or other objects are instantiated as a number of separate documents, traceability shall be maintained within the document structures and in a hierarchical manner. (k1=0.7394, sayfa=120, satır=36-37)
+
+- The output of the Traceability process shall be the subject of formal Configuration Management. (k1=0.6917, sayfa=120, satır=38-38)
+
+- If a block/subgraph is not connected from the subgraph containing the entry block, that block is unreachable during any execution, and so is unreachable code; it can be safely removed. (k1=0.3638, sayfa=121, satır=26-28)
+
+- These edges should be split (a new block should be created in the middle of the edge) in order to insert computations on the edge abnormal edge an edge whose destination is unknown. (k1=0.3552, sayfa=122, satır=7-10)
+
+- Exception handling constructs can produce them impossible edge (also known as a fake edge) an edge which has been added to the graph solely to preserve the property that the exit block postdominates all blocks. (k1=0.3231, sayfa=122, satır=10-14)
+
+- Advantage: The format of the table and the possible entries in each field can serve as a checklist during verification. (k1=0.3269, sayfa=123, satır=12-13)
+
+- As a consequence, programs, specifications or models can be produced at a higher level, possibly by the end-user. (k1=0.3478, sayfa=123, satır=25-26)
+
+- (informative) Relationship between this European Standard and the Essential Requirements of EU Directive (EU) 2016/797 aimed to be covered This European Standard has been prepared under a Commission’s standardization request “M/483 Mandate to CEN and CENELEC for Standardisation in the field of interoperability of the rail system” to provide one voluntary means of conforming to (parts of) Essential Requirements of Directive (EU) 2016/797 of the European Parliament and of the Council of 11 May 2016 on interoperability of the rail system (recast) as specified in the relevant technical specifications for interoperability (TSI). (k1=0.3774, sayfa=124, satır=1-8)
+
+- Users of this standard should consult frequently the latest list published in the Official Journal of the European Union. (k1=0.3943, sayfa=125, satır=43-45)
+
+- WARNING 2 — Other Union legislation may be applicable to the products falling within the scope of this standard. (k1=0.5517, sayfa=125, satır=46-47)
+
+- Organizations of all sizes and across all sectors choose standards to help them achieve their goals.Information on standardsWe can provide you with the knowledge that your organization needs to succeed. (k1=0.4826, sayfa=128, satır=2-2)
+
+- Find out more about British Standards by visiting our website at bsigroup.com/standards or contacting our Customer Services team or Knowledge Centre.Buying standardsYou can buy and download PDF versions of BSI publications, including British and adopted European and international standards, through our website at bsigroup.com/shop, where hard copies can also be purchased. (k1=0.6173, sayfa=128, satır=2-2)
+
+- If you need international and foreign standards from other Standards Development Organizations, hard copies can be ordered from our Customer Services team.Copyright in BSI publicationsAll the content in BSI publications, including British Standards, is the property of and copyrighted by BSI or some person or entity that owns copyright in the information used (such as the international standardization bodies) and has formally licensed such information to BSI for commercial publication and use.Save for the provisions below, you may not transfer, share or disseminate any portion of the standard to any other person. (k1=0.6914, sayfa=128, satır=2-2)
+
+- You may not adapt, distribute, commercially exploit or publicly display the standard or any portion thereof in any manner whatsoever without BSI’s prior written consent.Storing and using standardsStandards purchased in soft copy format:• A British Standard purchased in soft copy format is licensed to a sole named user for personal or internal company use only.• The standard may be stored on more than one device provided that it is accessible by the sole named user only and that only one copy is accessed at any one time.• A single paper copy may be printed for personal or internal company use only.Standards purchased in hard copy format:• A British Standard purchased in hard copy format is for personal or internal company use only.• It may not be further reproduced – in any format – to create an additional copy. (k1=0.6489, sayfa=128, satır=2-2)
+
+- This includes scanning of the document.If you need more than one copy of the document, or if you wish to share the document on an internal network, you can save money by choosing a subscription product (see ‘Subscriptions’).Reproducing extractsFor permission to reproduce content from BSI publications contact the BSI Copyright and Licensing team.SubscriptionsOur range of subscription services are designed to make using standards easier for you. (k1=0.5639, sayfa=128, satır=2-2)
+
+- You can keep in touch with standards developments and receive substantial discounts on the purchase price of standards, both in single copy and subscription format, by becoming a BSI Subscribing Member. (k1=0.3812, sayfa=128, satır=2-2)
+
+- Licences can cover as few or as many users as you wish. (k1=0.4278, sayfa=128, satır=2-2)
+
+- With updates supplied as soon as they’re available, you can be sure your documentation is current. (k1=0.4660, sayfa=128, satır=2-2)
+

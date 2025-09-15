@@ -1,0 +1,15 @@
+{
+  "onerilen_esik_k1": 0.877,
+  "hedef_precision": 0.9,
+  "ngram_range": [
+    1,
+    3
+  ],
+  "min_df": 2,
+  "max_df": 0.9,
+  "sublinear_tf": true,
+  "stopword_ozel": true,
+  "n_toplam": 1426,
+  "n_pozitif": 671,
+  "n_negatif": 755
+}
